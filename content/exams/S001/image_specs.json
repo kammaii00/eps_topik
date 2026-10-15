@@ -1,0 +1,128 @@
+[
+ {
+  "id": "cal_05",
+  "kind": "calendar",
+  "month": 7,
+  "first_weekday": 3,
+  "days": 31,
+  "mark": 5
+ },
+ {
+  "id": "cal_15",
+  "kind": "calendar",
+  "month": 7,
+  "first_weekday": 3,
+  "days": 31,
+  "mark": 15
+ },
+ {
+  "id": "cal_16",
+  "kind": "calendar",
+  "month": 7,
+  "first_weekday": 3,
+  "days": 31,
+  "mark": 16
+ },
+ {
+  "id": "cal_25",
+  "kind": "calendar",
+  "month": 7,
+  "first_weekday": 3,
+  "days": 31,
+  "mark": 25
+ },
+ {
+  "id": "tag_shoes_32000",
+  "kind": "price_tag",
+  "item": "운동화",
+  "price": 32000
+ },
+ {
+  "id": "tag_shoes_23000",
+  "kind": "price_tag",
+  "item": "운동화",
+  "price": 23000
+ },
+ {
+  "id": "tag_shoes_30200",
+  "kind": "price_tag",
+  "item": "운동화",
+  "price": 30200
+ },
+ {
+  "id": "tag_shoes_32500",
+  "kind": "price_tag",
+  "item": "운동화",
+  "price": 32500
+ },
+ {
+  "id": "order_2100",
+  "kind": "work_order",
+  "item": "포장 상자",
+  "qty": 2100
+ },
+ {
+  "id": "order_1020",
+  "kind": "work_order",
+  "item": "포장 상자",
+  "qty": 1020
+ },
+ {
+  "id": "order_12000",
+  "kind": "work_order",
+  "item": "포장 상자",
+  "qty": 12000
+ },
+ {
+  "id": "order_1200",
+  "kind": "work_order",
+  "item": "포장 상자",
+  "qty": 1200
+ },
+ {
+  "id": "chart_commute",
+  "kind": "bar_chart",
+  "title": "우리 공장 직원 출근 방법 (100명)",
+  "unit": "명",
+  "data": [
+   [
+    "지하철",
+    40
+   ],
+   [
+    "버스",
+    25
+   ],
+   [
+    "걷기",
+    20
+   ],
+   [
+    "자전거",
+    15
+   ]
+  ]
+ },
+ {
+  "id": "notice_dorm",
+  "kind": "notice",
+  "title": "기숙사 이용 안내",
+  "lines": [
+   "밤 11시까지 기숙사에 들어와야 합니다.",
+   "방에서 요리하면 안 됩니다. (1층 공용 주방 이용)",
+   "세탁실: 매일 오전 7시 ~ 오후 10시",
+   "외박할 때는 관리실에 미리 알려 주세요."
+  ]
+ },
+ {
+  "id": "shop_laundry",
+  "kind": "sign_board",
+  "name": "행복 세탁소",
+  "lines": [
+   "영업시간: 오전 8시 ~ 오후 9시",
+   "매주 일요일 휴무",
+   "☎ 031-123-4567",
+   "경기도 안산시 단원구"
+  ]
+ }
+]

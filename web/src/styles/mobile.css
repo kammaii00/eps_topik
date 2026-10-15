@@ -1,0 +1,31 @@
+/* 휴대폰 화면(가로 900px 미만): 상단 고정 막대 + 아래에서 올라오는 답안표 */
+@media (max-width: 899px) {
+  .hd-row { padding: 6px 12px; }
+  .hd-title, .hd-note, .hd-seat { display: none; }
+  .brand { font-size: 17px; flex: 1; }
+  .hd-row.sub { justify-content: flex-end; }
+  .app-body { padding: 0; }
+  .panel { border-radius: 0; border-left: none; border-right: none; }
+  .exam-layout { flex-direction: column; border-radius: 0; border: none; }
+  .mobile-bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10; display: flex; align-items: center; gap: 6px; padding-block: 8px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); background: var(--side); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .mobile-bar .btn { white-space: nowrap; font-size: 13px; padding: 4px 10px; min-height: 34px; }
+  .mb-sec { font-weight: 700; white-space: nowrap; }
+  .mb-time { font-weight: 800; color: var(--ng); flex: 1; font-variant-numeric: tabular-nums; }
+  .mobile-bar .btn.submit { width: auto; font-size: 13px; min-height: 34px; padding: 4px 10px; border-radius: 999px; }
+  .q-pane { padding-block: 16px 24px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); border-top: none; }
+  .nav-row { position: sticky; bottom: 0; background: var(--panel); padding: 10px 0 4px; border-top: 1px solid var(--line); margin-top: 18px; }
+  .nav-pos { color: var(--muted); font-weight: 700; }
+  .option { min-height: 48px; }
+  .options.grid { gap: 8px; }
+  .q-img { max-width: 100%; }
+  .sheet-backdrop { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.4); z-index: 40; display: flex; align-items: flex-end; }
+  .sheet { background: var(--side); width: 100%; max-height: 80vh; border-radius: 16px 16px 0 0; padding: 14px 16px 20px; display: grid; gap: 12px; }
+  .answer-grid { max-height: 50vh; }
+  .step-body { padding: 16px; }
+  .seat-big b { font-size: 48px; }
+  .review-card { border-radius: 0; padding: 14px 16px; }
+  .bar-row { grid-template-columns: minmax(84px, 36%) 1fr 44px; }
+}
+@media (min-width: 900px) {
+  .mobile-bar { display: none; }
+}

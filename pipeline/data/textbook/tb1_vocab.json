@@ -1,0 +1,6884 @@
+[
+ {
+  "word": "간장",
+  "en": "soy sauce",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "간호사",
+  "en": "nurse",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "갈색",
+  "en": "brown",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "갈아타다",
+  "en": "to transfer (bus/train/subway)",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "감기에 걸리다",
+  "en": "to catch a cold",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "1월",
+  "en": "January",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "감사(하다)",
+  "en": "gratitude, to appreciate",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "2월",
+  "en": "February",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "갑자기",
+  "en": "suddenly",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "3월",
+  "en": "March",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "값",
+  "en": "price",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "4월",
+  "en": "April",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "값을 깎다",
+  "en": "to bargain",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "5월",
+  "en": "May",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "강",
+  "en": "river",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "6월",
+  "en": "June",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "강강술래",
+  "en": "Ganggangsullae",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "7월",
+  "en": "July",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "갖다주다",
+  "en": "to bring",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "8월",
+  "en": "August",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "같이",
+  "en": "together",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "9월",
+  "en": "September",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "개",
+  "en": "thing (classifier)",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "10월",
+  "en": "October",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "개천절",
+  "en": "National Foundation Day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "11월",
+  "en": "November",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "거기",
+  "en": "there",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "12월",
+  "en": "December",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "거래 날짜",
+  "en": "transaction date",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "거래 내역",
+  "en": "transaction history",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "거실",
+  "en": "living room",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "K-댄스",
+  "en": "K-dance",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "거울",
+  "en": "mirror",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "K-드라마",
+  "en": "K-drama",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "거주지",
+  "en": "residence",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "K-뷰티",
+  "en": "K-beauty",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "걱정(하다)",
+  "en": "worry, to be worried",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "K-예능",
+  "en": "K-variety show",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "건너가다",
+  "en": "to cross",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "K-웹툰",
+  "en": "K-webtoon",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "건너편",
+  "en": "across from",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "K-팝",
+  "en": "K-pop",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "건물",
+  "en": "building",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "K-푸드",
+  "en": "K-food",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "걷다",
+  "en": "to walk",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "걸레",
+  "en": "cleaning cloth",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "걸리다",
+  "en": "(time) it takes",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "걸어가다",
+  "en": "to go on foot",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "걸어오다",
+  "en": "to come on foot",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "가구",
+  "en": "furniture",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "검색(하다)",
+  "en": "search, to search",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "가깝다",
+  "en": "to be close",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "게임(하다)",
+  "en": "game, to play a game",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "가다",
+  "en": "to go",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "겨울",
+  "en": "winter",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "가렵다",
+  "en": "to feel itchy",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "결혼식",
+  "en": "wedding",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "가르치다",
+  "en": "to teach",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "경기(하다)",
+  "en": "game, to play a game",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "가방",
+  "en": "bag",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "경기장",
+  "en": "stadium",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "가볍다",
+  "en": "to be light",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "경찰관",
+  "en": "police officer",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "가사",
+  "en": "lyrics",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "경치가 좋다",
+  "en": "to be scenic",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "가수",
+  "en": "singer",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "계란",
+  "en": "egg",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "가슴",
+  "en": "chest",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "계산(하다)",
+  "en": "payment, to pay",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "가위",
+  "en": "scissors",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "계산기",
+  "en": "calculator",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "가을",
+  "en": "fall/autumn",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "계시다",
+  "en": "to exist (honorific)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "가족",
+  "en": "family",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "계약(하다)",
+  "en": "contract, to sign the contract",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "가족사진",
+  "en": "family picture",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "계약금을 내다",
+  "en": "to pay the holding deposit",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "부록",
+  "en": "어휘 색인 371 계절 seasons",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "계좌",
+  "en": "bank account",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "국제 특급 우편",
+  "en": "(EMS) Express Mail Service (EMS)",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "계좌 번호",
+  "en": "account number",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "굽다",
+  "en": "to grill",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "계좌 이체",
+  "en": "bank transfer",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "권",
+  "en": "volume (classifier)",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "계획(하다)",
+  "en": "plan, to plan",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "귀",
+  "en": "ear",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "고급",
+  "en": "advanced",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "귀엽다",
+  "en": "to be cute",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "고기",
+  "en": "meat",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "그것",
+  "en": "that (thing)",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "고소하다",
+  "en": "to be nutty",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "그래서",
+  "en": "so",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "고속버스",
+  "en": "express bus",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "그래요?",
+  "en": "really?",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "고시원",
+  "en": "goshiwon(a small room typically rented by students)",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "그러면",
+  "en": "then",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "그릇",
+  "en": "dish",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "고향",
+  "en": "hometown",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "그리다",
+  "en": "to draw",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "골프",
+  "en": "golf",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "그림",
+  "en": "picture",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "공공장소",
+  "en": "public places",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "그쪽",
+  "en": "over there",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "공기",
+  "en": "bowl",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "그치다",
+  "en": "to stop",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "공무원",
+  "en": "public official",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "근로자",
+  "en": "worker",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "공부(하다)",
+  "en": "study, to study",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "근로자의 날",
+  "en": "Labor Day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "공원",
+  "en": "park",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "근처",
+  "en": "nearby",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "공항",
+  "en": "airport",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "글",
+  "en": "post",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "과일",
+  "en": "fruit",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "금반지",
+  "en": "gold ring",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "과자",
+  "en": "snack",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "금연(하다)",
+  "en": "non-smoking, to quit smoking",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "관람(하다)",
+  "en": "viewing, to view/watch",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "금요일",
+  "en": "Friday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "관중",
+  "en": "spectator",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "금지(하다)",
+  "en": "prohibited, to prohibit",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "관중석",
+  "en": "spectator seat",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "기간",
+  "en": "period",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "광복절",
+  "en": "National Liberation Day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "기념(하다)",
+  "en": "commemoration, to commemorate",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "교실",
+  "en": "class",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "기념일",
+  "en": "Commemorative Day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "교육(하다)",
+  "en": "education, to educate",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "기다리다",
+  "en": "to wait",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "교통",
+  "en": "transportation",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "기도(하다)",
+  "en": "prayer, to pray",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "교통수단",
+  "en": "means of transportation",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "기분",
+  "en": "mood",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "교환(하다)",
+  "en": "exchange, to exchange",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "기쁘다",
+  "en": "to be happy",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "교회",
+  "en": "church",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "기숙사",
+  "en": "dorm (dormitory)",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "구",
+  "en": "nine",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "기술자",
+  "en": "technician",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "구경(하다)",
+  "en": "sightseeing, to sightsee",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "기차",
+  "en": "train",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "구두",
+  "en": "(formal) shoes",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "기차역",
+  "en": "train station",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "구매(하다)",
+  "en": "purchase, to purchase",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "기침(하다)",
+  "en": "cough, to cough",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "구역",
+  "en": "area",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "기타",
+  "en": "guitar",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "구하다",
+  "en": "to find",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "길",
+  "en": "street",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "국",
+  "en": "soup",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "길다",
+  "en": "to be long",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "국경일",
+  "en": "National Holiday",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "김",
+  "en": "seaweed",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "국기",
+  "en": "national flag",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "김밥",
+  "en": "gimbap",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "국내 소포",
+  "en": "domestic package",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "김치찌개",
+  "en": "kimchi-jjigae (kimchi stew)",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "국적",
+  "en": "nationality",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "까만색",
+  "en": "black",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "국제 우편",
+  "en": "international mail",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "깍두기",
+  "en": "cubed radish kimchi",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "깎다",
+  "en": "to peel",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "깨끗하다",
+  "en": "to be clean",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "노래방",
+  "en": "karaoke room",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "꼭",
+  "en": "definitely",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "놀이",
+  "en": "games",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "꽃",
+  "en": "flower",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "놀이공원",
+  "en": "amusement park",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "끓이다",
+  "en": "to boil (in broth)",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "농구(하다)",
+  "en": "basketball, to paly basketball",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "끝나다",
+  "en": "to expire/end",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "농부",
+  "en": "farmer",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "누구",
+  "en": "who",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "누나",
+  "en": "older sister (to a younger brother)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "눈",
+  "en": "eye",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "눈병이 나다",
+  "en": "to get an eye infection",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "나가다",
+  "en": "to go out",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "눈이 오다",
+  "en": "to snow",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "나라",
+  "en": "country",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "늦다",
+  "en": "to be late",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "나쁘다",
+  "en": "to be bad",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "나오다",
+  "en": "to come out",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "나이",
+  "en": "age",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "나흘",
+  "en": "four days",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "다",
+  "en": "all",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "낚시(하다)",
+  "en": "fish, to fish",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "다니다",
+  "en": "to attend",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "난방",
+  "en": "heating",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "다리",
+  "en": "leg",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "날",
+  "en": "day",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "다리를 꼬다",
+  "en": "to cross one's leg",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "날씨",
+  "en": "weather",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "다리미",
+  "en": "iron",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "날짜",
+  "en": "dates",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "다섯",
+  "en": "five",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "남동생",
+  "en": "younger brother",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "다운로드(하다)",
+  "en": "download, to download",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "남매",
+  "en": "brother and sister",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "다음",
+  "en": "next",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "남자",
+  "en": "man",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "다음 달",
+  "en": "next month",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "남편",
+  "en": "husband",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "다음 주",
+  "en": "next week",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "낮",
+  "en": "daytime",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "다치다",
+  "en": "to injure",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "낮잠",
+  "en": "nap",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "닦다",
+  "en": "to brush/wipe",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "내년",
+  "en": "next year",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "단체",
+  "en": "group",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "내려가다",
+  "en": "to go down",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "닫다",
+  "en": "to close",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "내려받다",
+  "en": "to download",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "달다",
+  "en": "to be sweet",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "내려오다",
+  "en": "to come down",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "달다",
+  "en": "to put (up/on)",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "내리다",
+  "en": "to get off",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "달러",
+  "en": "dollar",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "내용",
+  "en": "content",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "달력",
+  "en": "calendar",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "내일",
+  "en": "tomorrow",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "닭고기",
+  "en": "chicken",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "냄비",
+  "en": "pot",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "담",
+  "en": "perimeter wall",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "냉장고",
+  "en": "refrigerator",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "담배꽁초",
+  "en": "cigarette butts",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "너무",
+  "en": "too (much)",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "담배를 피우다",
+  "en": "to smoke (a cigarette)",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "넓다",
+  "en": "to be spacious",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "답답하다",
+  "en": "to feel stifled",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "넣다",
+  "en": "to put in",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "당근",
+  "en": "carrot",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "네",
+  "en": "yes",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "대문",
+  "en": "main gate",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "네팔",
+  "en": "Nepal",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "대상",
+  "en": "grand prize",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "넷",
+  "en": "four",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "대접(하다)",
+  "en": "treat, to serve",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "노란색",
+  "en": "yellow",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "댁",
+  "en": "house (honorific)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "노래(하다)",
+  "en": "song, to sing",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "댓글을 달다",
+  "en": "to post a comment",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "노래를 부르다",
+  "en": "to sing (a song)",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "더럽다",
+  "en": "to be dirty",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "떡",
+  "en": "rice cake",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "덥다",
+  "en": "to be hot",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "떡국",
+  "en": "tteokguk (sliced rice cake soup)",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "데우다",
+  "en": "to reheat",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "떡볶이",
+  "en": "tteokbokki",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "도서관",
+  "en": "library",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "떨리다",
+  "en": "to be nervous",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "도와주다",
+  "en": "to help",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "또",
+  "en": "also",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "도장",
+  "en": "seal",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "똑똑하다",
+  "en": "to be smart",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "도착(하다)",
+  "en": "arrival, to arrive",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "뛰어다니다",
+  "en": "to run around",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "독립(하다)",
+  "en": "independence, to be independent",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "뜨겁다",
+  "en": "to be hot (for objects)",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "독서(하다)",
+  "en": "reading, to read (books)",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "돈",
+  "en": "money",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "돈가스",
+  "en": "pork cutlet",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "돈을 넣다",
+  "en": "to put in money",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "라면",
+  "en": "ramen",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "돈을 보내다",
+  "en": "to send moneey",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "라오스",
+  "en": "Laos",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "돈을 찾다",
+  "en": "to take out money",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "레몬",
+  "en": "lemon",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "돌",
+  "en": "first birthday",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "로그아웃",
+  "en": "log out",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "돌리다",
+  "en": "to run",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "로그인",
+  "en": "log in",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "돌잔치",
+  "en": "first birthday party",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "동료",
+  "en": "colleague",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "동전",
+  "en": "coin",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "동지",
+  "en": "winter solstice",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "마늘",
+  "en": "garlic",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "동티모르",
+  "en": "East Timor",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "마당",
+  "en": "yard",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "동호회",
+  "en": "club",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "마루",
+  "en": "maru (floor space for gathering)",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "돼지고기",
+  "en": "pork",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "마리",
+  "en": "animal (classifier)",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "된장찌개",
+  "en": "doenjang-jjigae (soybean paste stew) 131 마스크 mask",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "둘",
+  "en": "two",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "마시다",
+  "en": "to drink",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "둘러보다",
+  "en": "to look around",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "마을버스",
+  "en": "local bus",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "뒤",
+  "en": "behind",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "마음에 들다",
+  "en": "to like (something)",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "드리다",
+  "en": "to give (honorific)",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "마음을 전하다",
+  "en": "to express one’s heart",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "드시다",
+  "en": "to eat (honorific)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "마트",
+  "en": "mart",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "듣다",
+  "en": "to listen",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "만",
+  "en": "ten thousand",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "들다",
+  "en": "to hold",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "만나다",
+  "en": "to meet",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "들어가다",
+  "en": "to go in",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "만두",
+  "en": "dumplings",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "들어오다",
+  "en": "to come in",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "만들다",
+  "en": "to make",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "1등",
+  "en": "1st place",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "만지다",
+  "en": "to touch",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "등기 소포",
+  "en": "registered package",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "많다",
+  "en": "to be many/much",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "등기 우편",
+  "en": "registered mail",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "많이",
+  "en": "many/much",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "등산(하다)",
+  "en": "hiking, to hike",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "말(하다)",
+  "en": "speech, to speak",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "따뜻하다",
+  "en": "to be warm",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "말씀하시다",
+  "en": "to speak (honorific)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "따라 부르다",
+  "en": "to sing along",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "맑다",
+  "en": "to be clear",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "따라 추다",
+  "en": "to dance along",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "맛",
+  "en": "taste",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "따로",
+  "en": "separately",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "맛없다",
+  "en": "to be not delicious",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "딸",
+  "en": "daughter",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "맛이 좋다",
+  "en": "to be tasty",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "딸기",
+  "en": "strawberry",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "맛있다",
+  "en": "to be dilicious",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "떠들다",
+  "en": "to make noise",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "맛집",
+  "en": "famous restaurant",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "미용실",
+  "en": "hair salon",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "맞은편",
+  "en": "opposite",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "민박",
+  "en": "B&B (bed and breakfast)",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "매일",
+  "en": "everyday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "민속촌",
+  "en": "folk village",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "매점",
+  "en": "snack bar",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "밑",
+  "en": "beneath",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "맵다",
+  "en": "to be spicy",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "머리",
+  "en": "hair/head",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "머리가 아프다",
+  "en": "to have a headache",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "먹다",
+  "en": "to eat",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "바꾸다",
+  "en": "to exchange",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "먼저",
+  "en": "first",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "바다",
+  "en": "sea",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "먼지",
+  "en": "dust",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "바닥",
+  "en": "floor",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "먼지를 털다",
+  "en": "to dust off",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "바람이 불다",
+  "en": "to be windy",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "멀다",
+  "en": "to be far",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "바쁘다",
+  "en": "to be busy",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "멋있다",
+  "en": "to be goodlooking",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "바지",
+  "en": "pants",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "메시지",
+  "en": "message",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "박물관",
+  "en": "museum",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "명",
+  "en": "person (classifier)",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "밖",
+  "en": "outside",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "몇시",
+  "en": "what time",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "반",
+  "en": "half",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "모든",
+  "en": "all",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "모바일 메신저",
+  "en": "mobile messenger",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "반말(하다)",
+  "en": "non-honorific speech, to speak using non-honorific language",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "모바일 뱅킹",
+  "en": "mobile banking",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "반바지",
+  "en": "shorts",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "모이다",
+  "en": "to gather",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "반입(하다)",
+  "en": "bringing in, to bring",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "모임",
+  "en": "meetings",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "반찬",
+  "en": "side dish",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "모자",
+  "en": "hat/cap",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "반창고",
+  "en": "adhesive plaster",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "모집(하다)",
+  "en": "recruitment, to recruit",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "목수",
+  "en": "carpenter",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "받는 사람/",
+  "en": "수취인 recipient",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "목요일",
+  "en": "Thursday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "받다",
+  "en": "to receive",
+  "page": 274,
+  "unit": 23
+ },
+ {
+  "word": "목이 붓다",
+  "en": "to have a sore throat",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "발",
+  "en": "foot",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "몸",
+  "en": "body",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "발목",
+  "en": "ankle",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "몽골",
+  "en": "Mongolia",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "밝다",
+  "en": "to be bright",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "무겁다",
+  "en": "to be heavy",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "밤",
+  "en": "night",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "무게를 재다",
+  "en": "to weigh",
+  "page": 274,
+  "unit": 23
+ },
+ {
+  "word": "밥",
+  "en": "rice",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "무단 횡단(하다)",
+  "en": "jaywalking, to jaywalk",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "밥그릇",
+  "en": "rice bowl",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "무료",
+  "en": "free",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "밥솥",
+  "en": "rice cooker",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "무릎",
+  "en": "knee",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "밥을 하다/짓다",
+  "en": "to cook rice",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "무엇",
+  "en": "what",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "방",
+  "en": "room",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "묵다",
+  "en": "to stay",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "방글라데시",
+  "en": "Bangladesh",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "문의(하다)",
+  "en": "inquiries, to inquire",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "방문",
+  "en": "room door",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "문화",
+  "en": "culture",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "방문 접수",
+  "en": "in-person registration",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "물",
+  "en": "water",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "방문(하다)",
+  "en": "visit, to visit",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "물건",
+  "en": "supply",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "방바닥",
+  "en": "floor",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "물품",
+  "en": "item",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "방법",
+  "en": "method",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "뭐",
+  "en": "what",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "방향",
+  "en": "direction",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "미안하다",
+  "en": "to be sorry",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "배",
+  "en": "ship",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "미얀마",
+  "en": "Myanmar",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "배",
+  "en": "stomach",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "미역국",
+  "en": "seaweed soup",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "배가 아프다",
+  "en": "to have a stomachache",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "부치다",
+  "en": "to send",
+  "page": 274,
+  "unit": 23
+ },
+ {
+  "word": "배송(하다)",
+  "en": "delivery, to deliver",
+  "page": 274,
+  "unit": 23
+ },
+ {
+  "word": "부탁",
+  "en": "favor",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "배우",
+  "en": "actor",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "분",
+  "en": "minute",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "배우다",
+  "en": "to learn",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "분",
+  "en": "person (honorific, classifier)",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "배탈이 나다",
+  "en": "to have an upset stomach",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "분류사",
+  "en": "classifiers",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "백",
+  "en": "hundred",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "밴드",
+  "en": "band-aid",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "분리배출(하다)",
+  "en": "separation and disposal, to separate and dispose",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "밴드를 붙이다",
+  "en": "to apply a band-aid",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "분야",
+  "en": "categories",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "버리다",
+  "en": "to throw away",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "분홍색",
+  "en": "pink",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "버스 정류장",
+  "en": "bus stop",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "불고기",
+  "en": "bulgogi",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "버스 터미널",
+  "en": "bus terminal",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "불편하다",
+  "en": "to be inconvenient",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "버튼을 누르다",
+  "en": "to press the button",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "붕대",
+  "en": "gauze bandage",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "번",
+  "en": "times",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "붕대를 감다",
+  "en": "to wrap a bandage",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "번호표를 뽑다",
+  "en": "to take a ticket number",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "블로그",
+  "en": "blog",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "법률",
+  "en": "legal",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "비가 오다",
+  "en": "to rain",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "베개",
+  "en": "pillow",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "비밀번호",
+  "en": "password",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "베란다",
+  "en": "veranda",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "비빔밥",
+  "en": "bibimbap",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "베트남",
+  "en": "Vietnam",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "비상약",
+  "en": "emergency medicine",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "별로",
+  "en": "not really",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "비싸다",
+  "en": "to be expensive",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "병",
+  "en": "bottle",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "비행기",
+  "en": "airplane",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "병원",
+  "en": "hospital",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "빌라",
+  "en": "small apartment",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "보관(하다)",
+  "en": "storage, to store",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "빗",
+  "en": "brush",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "보내는 사람/",
+  "en": "발신인 sender",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "빗자루",
+  "en": "broom",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "빨간색",
+  "en": "red",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "보내다",
+  "en": "to send",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "빨래(하다)",
+  "en": "laundry/to wash clothes",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "보다",
+  "en": "to watch",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "빨래를 걷다",
+  "en": "to take down the laundry",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "보라색",
+  "en": "violet",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "빨래를 널다",
+  "en": "to hang the laundry",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "보름달",
+  "en": "full moon",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "빵",
+  "en": "bread",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "보이다",
+  "en": "to show",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "뼈가 부러지다",
+  "en": "to have a broken bone",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "보증금",
+  "en": "security deposit",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "보통",
+  "en": "usually",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "보호자",
+  "en": "guardian",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "복날",
+  "en": "the hottest days of summer",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "사",
+  "en": "four",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "볶다",
+  "en": "to stir fry",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "사거리",
+  "en": "intersection",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "볼링",
+  "en": "bowling",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "사과",
+  "en": "apple",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "볼펜",
+  "en": "(ballpoint) pen",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "사다",
+  "en": "to buy",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "봄",
+  "en": "spring",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "사람",
+  "en": "person",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "뵙다",
+  "en": "to see/visit (honorific)",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "사무실",
+  "en": "office",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "부동산",
+  "en": "real estate agency",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "사원",
+  "en": "mosque",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "부르다",
+  "en": "to call",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "사이",
+  "en": "between",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "부모님",
+  "en": "parents",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "사진",
+  "en": "photo",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "부엌",
+  "en": "kitchen",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "사흘",
+  "en": "three days",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "부족하다",
+  "en": "to be lacking",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "산",
+  "en": "moumtain",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "부지런하다",
+  "en": "to be diligent",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "산책(하다)",
+  "en": "walk, to take a walk",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "소독약",
+  "en": "disinfectant",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "삶다",
+  "en": "to boil (in water)",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "소리를 내다",
+  "en": "to make noise",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "삼",
+  "en": "three",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "소방관",
+  "en": "firefighter",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "삼계탕",
+  "en": "samgyetang",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "소원",
+  "en": "wish",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "삼십",
+  "en": "thirty",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "소원을 빌다",
+  "en": "to make a wish",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "삼일절",
+  "en": "Independence Movement Day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "소파",
+  "en": "sofa",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "상담(하다)",
+  "en": "consultation, to consult",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "소화가 안 되다",
+  "en": "to have indigestion",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "상자",
+  "en": "box",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "손",
+  "en": "hand",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "상태",
+  "en": "state",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "손가락",
+  "en": "finger",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "상품권",
+  "en": "gift certificate",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "손목",
+  "en": "wrist",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "상하다",
+  "en": "to be spoiled",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "손이 베이다",
+  "en": "to cut one's hand",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "새벽",
+  "en": "dawn",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "송금(하다)",
+  "en": "money transfer, to transfer money",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "새치기(하다)",
+  "en": "to cut in line",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "송편",
+  "en": "songpyeon",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "색깔",
+  "en": "colors",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "쇼핑(하다)",
+  "en": "shopping, to shop",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "생선",
+  "en": "fish",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "쇼핑몰",
+  "en": "shopping mall",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "생선구이",
+  "en": "grilled fish",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "수거함",
+  "en": "collection bin",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "생선회",
+  "en": "raw fish",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "수박",
+  "en": "watermelon",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "생일",
+  "en": "birthday",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "수술(하다)",
+  "en": "surgery, to perform surgery",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "생활",
+  "en": "life",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "수술을 받다",
+  "en": "to undergo surgery",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "생활용품",
+  "en": "daily necessities",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "수업",
+  "en": "class",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "샤워(하다)",
+  "en": "shower, to take a shower",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "수영(하다)",
+  "en": "swimming, to swim",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "서류",
+  "en": "document",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "수요일",
+  "en": "Wednesday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "서명(하다)",
+  "en": "signature, to sign",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "수저",
+  "en": "spoon and chopstiks",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "서비스",
+  "en": "services",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "숙소",
+  "en": "accommodation",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "선글라스",
+  "en": "sunglasses",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "숟가락",
+  "en": "spoon",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "선박 우편",
+  "en": "surface mail",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "술",
+  "en": "alcohol",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "선생님",
+  "en": "teacher (honorific)",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "숫자",
+  "en": "number",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "설거지(하다)",
+  "en": "dish-washing, to wash the dishes",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "쉬다",
+  "en": "to take a break",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "설날",
+  "en": "Lunar New Year",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "쉽다",
+  "en": "to be easy",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "설사(하다)",
+  "en": "diarrhea, to have diarrhea",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "슈퍼마켓",
+  "en": "supermarket",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "설탕",
+  "en": "sugar",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "스리랑카",
+  "en": "Sri Lanka",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "섬",
+  "en": "island",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "스마트폰",
+  "en": "smartphone",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "성격",
+  "en": "personality",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "스승의 날",
+  "en": "Teacher’s Day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "성격이 급하다",
+  "en": "to be impatient",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "스케이트",
+  "en": "skate",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "성묘하다",
+  "en": "to visit ancestral graves",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "스키",
+  "en": "ski",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "성함",
+  "en": "name (honorific)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "슬리퍼",
+  "en": "slippers",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "세배하다",
+  "en": "to do the New Year's bow",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "슬프다",
+  "en": "to be sad",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "세뱃돈",
+  "en": "New Year’s cash gift",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "시",
+  "en": "hour",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "세탁 세제",
+  "en": "laundry detergent",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "시간",
+  "en": "time",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "세탁기",
+  "en": "washer",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "시계",
+  "en": "clock",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "셋",
+  "en": "three",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "시끄럽다",
+  "en": "to be noisy",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "소고기",
+  "en": "beef",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "시내버스",
+  "en": "city bus",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "소금",
+  "en": "salt",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "시다",
+  "en": "to be sour",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "소독(하다)",
+  "en": "disinfection, to disinfect",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "시상내용",
+  "en": "prize details",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "부록",
+  "en": "어휘 색인 377 시외버스 intercity bus",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "아름답다",
+  "en": "to be beautiful",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "시원하다",
+  "en": "to be cool",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "아버지",
+  "en": "father",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "시작(하다)",
+  "en": "start, to start",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "아빠",
+  "en": "dad",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "시장",
+  "en": "market",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "아이돌",
+  "en": "K-pop Idol",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "식당",
+  "en": "restaurant",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "아이디",
+  "en": "ID",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "식사(하다)",
+  "en": "meal, to have a meal",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "아주",
+  "en": "very",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "식탁",
+  "en": "table",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "아직",
+  "en": "not yet",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "신다",
+  "en": "to wear (on feet)",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "아침",
+  "en": "morning",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "신문",
+  "en": "newspaper",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "아파트",
+  "en": "apartment",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "신발",
+  "en": "shoes",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "아프다",
+  "en": "to be sick",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "신분증",
+  "en": "identification card",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "아홉",
+  "en": "nine",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "신용카드",
+  "en": "credit card",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "안",
+  "en": "inside",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "신청(하다)",
+  "en": "application, to apply",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "안경",
+  "en": "glasses",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "신청서",
+  "en": "application form",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "안전",
+  "en": "safety",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "신체",
+  "en": "body parts",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "앉다",
+  "en": "to sit",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "신호",
+  "en": "traffic signals",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "알아보다",
+  "en": "to look for (a house)",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "실내",
+  "en": "indoor",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "알약",
+  "en": "pill",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "실수(하다)",
+  "en": "mistake, to mistake",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "앞",
+  "en": "in front of",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "실외",
+  "en": "outdoor",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "싫어하다",
+  "en": "to dislike",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "애플리케이션",
+  "en": "(앱) phone application (app)",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "심심하다",
+  "en": "to be bored",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "액세서리",
+  "en": "accessories",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "십",
+  "en": "ten",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "야구(하다)",
+  "en": "baseball, to play baseball",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "싱겁다",
+  "en": "to be bland",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "약",
+  "en": "medicin",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "싱싱하다",
+  "en": "to be fresh",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "약국",
+  "en": "pharmacy",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "싸다",
+  "en": "to be cheap",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "약속",
+  "en": "appointment",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "싸다",
+  "en": "to wrap up/pack",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "약을 먹다",
+  "en": "to take medicine",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "썰다",
+  "en": "to slice",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "약을 뿌리다",
+  "en": "to spray medicine",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "쓰다",
+  "en": "to wear (on the head)",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "얌전하다",
+  "en": "to be calm",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "쓰다",
+  "en": "to be bitter",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "양념",
+  "en": "seasonings",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "쓰다",
+  "en": "to write",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "양말",
+  "en": "socks",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "쓰레기",
+  "en": "waste/trash",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "양파",
+  "en": "onion",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "쓰레기봉투",
+  "en": "trash bag",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "어깨",
+  "en": "shoulder",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "쓰레기통",
+  "en": "waste bin",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "어느",
+  "en": "which",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "쓸다",
+  "en": "to sweep",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "어둡다",
+  "en": "to be dark",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "씨",
+  "en": "Mr./Ms.",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "어디",
+  "en": "where",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "씻다",
+  "en": "to wash",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "어때요?",
+  "en": "How is it?",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "어떻게",
+  "en": "how",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "어렵다",
+  "en": "to be difficult",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "어른",
+  "en": "elders",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "어리다",
+  "en": "to be young",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "아내",
+  "en": "wife",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "어린이날",
+  "en": "Children’s Day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "아니요",
+  "en": "no",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "어머니",
+  "en": "mother",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "아들",
+  "en": "son",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "어버이날",
+  "en": "Parent's Day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "아래",
+  "en": "under",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "어부",
+  "en": "fisherperson",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "어제",
+  "en": "yesterday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "예의에 어긋나다",
+  "en": "to act disrespectfully",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "어지럽다",
+  "en": "to be messy",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "예전",
+  "en": "in the past",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "언니",
+  "en": "older sister (to a younger sister)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "예절",
+  "en": "etiquette",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "언제",
+  "en": "when",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "오",
+  "en": "five",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "얼굴",
+  "en": "face",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "오곡밥",
+  "en": "five-grain rice",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "얼마나",
+  "en": "how much",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "오늘",
+  "en": "today",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "엄마",
+  "en": "mom",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "오다",
+  "en": "to come",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "업로드(하다)",
+  "en": "upload, to upload",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "오렌지",
+  "en": "orange",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "에스엔에스",
+  "en": "(SNS) social media, social networking service (SNS)",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "오른쪽",
+  "en": "right",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "오빠",
+  "en": "older brother (to a younger sister)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "에어컨",
+  "en": "air conditioner",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "오토바이",
+  "en": "motorcycle",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "엑스레이를 찍다",
+  "en": "to take an X-ray",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "오피스텔",
+  "en": "officetel",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "여권",
+  "en": "passport",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "옥상",
+  "en": "rooftop",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "여기",
+  "en": "here",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "온돌",
+  "en": "Ondol (Korean floor heating)",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "여덟",
+  "en": "eight",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "온천",
+  "en": "hot spring",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "여동생",
+  "en": "younger sister",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "올라가다",
+  "en": "to go up",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "여러",
+  "en": "several",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "올라오다",
+  "en": "to come up",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "여름",
+  "en": "summer",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "올리다",
+  "en": "to upload",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "여보세요?",
+  "en": "hello? (on the phone)",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "올해",
+  "en": "this year",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "여섯",
+  "en": "six",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "옷",
+  "en": "clothes",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "여자",
+  "en": "woman",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "옷을 개다",
+  "en": "to fold clothes",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "여행(하다)",
+  "en": "travel/trip, to travel",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "옷을 다리다",
+  "en": "to iron clothes",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "여행지",
+  "en": "travel destinations",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "옷장",
+  "en": "closet",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "연고",
+  "en": "ointment",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "와이파이",
+  "en": "wifi",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "연고를 바르다",
+  "en": "to apply ointment",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "왜",
+  "en": "why",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "연날리기",
+  "en": "kite flying",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "외국어",
+  "en": "foreign language",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "연세",
+  "en": "age (honorific)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "외국인 등록증",
+  "en": "residence card",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "연필",
+  "en": "pencil",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "연휴",
+  "en": "long holiday",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "외국인근로자",
+  "en": "지원센터 Foreign Workers Support Center",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "열",
+  "en": "ten",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "외모",
+  "en": "looks",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "열",
+  "en": "fever",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "왼쪽",
+  "en": "left",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "열쇠",
+  "en": "key",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "요금",
+  "en": "fee",
+  "page": 274,
+  "unit": 23
+ },
+ {
+  "word": "열이 나다/있다",
+  "en": "to have a fever",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "요금을 내다",
+  "en": "to pay a fee",
+  "page": 274,
+  "unit": 23
+ },
+ {
+  "word": "영양제",
+  "en": "nutritional supplements",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "요리(하다)",
+  "en": "cooking, to cook",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "영어",
+  "en": "English",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "요리법",
+  "en": "cooking method",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "영향을 주다",
+  "en": "to influence",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "요리사",
+  "en": "cook",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "영화",
+  "en": "movie",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "요일",
+  "en": "days of the week",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "옆",
+  "en": "next to, side",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "요즘",
+  "en": "these days",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "예금(하다)",
+  "en": "deposit, to deposit",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "우동",
+  "en": "udon",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "예금주",
+  "en": "account holder",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "우산",
+  "en": "umbrella",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "예매(하다)",
+  "en": "reservation, to reserve (tickets)",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "우유",
+  "en": "milk",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "예불을 드리다",
+  "en": "to attend a Buddhist service",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "우즈베키스탄",
+  "en": "Uzbekistan",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "예쁘다",
+  "en": "to be pretty",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "우체국",
+  "en": "post office",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "예약(하다)",
+  "en": "booking, to book",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "우체통",
+  "en": "mailbox",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "부록",
+  "en": "어휘 색인 379 우편 postal mail",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "이메일",
+  "en": "e-mail",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "우편물",
+  "en": "mail",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "이모티콘",
+  "en": "emoticon",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "우편번호",
+  "en": "post code",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "이번",
+  "en": "this time",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "우표",
+  "en": "stamp",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "이번 달",
+  "en": "this month",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "운동(하다)",
+  "en": "exercise/sports, to exercise",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "이번 주",
+  "en": "this week",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "운동장",
+  "en": "sports field",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "이불",
+  "en": "blanket",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "운동화",
+  "en": "sneakers",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "이사(하다)",
+  "en": "move, to move",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "운전(하다)",
+  "en": "drive, to drive",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "이십",
+  "en": "twenty",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "운전기사",
+  "en": "driver",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "이야기(하다)",
+  "en": "talk, to talk",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "원",
+  "en": "won (Korean currency)",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "이용(하다)",
+  "en": "use, to use",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "원룸",
+  "en": "studio apartment",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "이쪽",
+  "en": "this way",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "원피스",
+  "en": "dress",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "이틀",
+  "en": "two days",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "월",
+  "en": "month",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "익일 특급",
+  "en": "next-day delivery",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "월세",
+  "en": "monthly rent",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "인기",
+  "en": "popularity",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "월요일",
+  "en": "Monday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "인기를 끌다",
+  "en": "to gain popularity",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "웹사이트",
+  "en": "website",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "인기상",
+  "en": "popularity award",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "위",
+  "en": "on",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "인도네시아",
+  "en": "Indonesia",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "위반(하다)",
+  "en": "violation, to violate",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "인사(하다)",
+  "en": "greeting, to greet",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "위치",
+  "en": "location",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "인터넷",
+  "en": "internet",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "유니폼",
+  "en": "uniform",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "인터넷 카페",
+  "en": "internet café",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "유리",
+  "en": "glass",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "일",
+  "en": "day",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "유명하다",
+  "en": "to be famous",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "일",
+  "en": "one",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "유스 호스텔",
+  "en": "youth hostel",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "일(하다)",
+  "en": "work, to work",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "유적지",
+  "en": "historic site",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "일곱",
+  "en": "seven",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "육",
+  "en": "six",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "일과",
+  "en": "daily routines",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "육교",
+  "en": "overpass",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "일반 소포",
+  "en": "regular package",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "윷놀이",
+  "en": "Yunnori",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "일반 우편",
+  "en": "standard mail",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "은행",
+  "en": "bank",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "일반쓰레기",
+  "en": "general waste",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "음력",
+  "en": "lunar calendar",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "일상",
+  "en": "everyday life",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "음식",
+  "en": "food",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "일어나다",
+  "en": "to get up",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "음식물",
+  "en": "food",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "일요일",
+  "en": "Sunday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "음악",
+  "en": "music",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "읽다",
+  "en": "to read",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "응원(하다)",
+  "en": "cheering, to cheer",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "입",
+  "en": "mouth",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "응원가",
+  "en": "cheering chant",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "입금(하다)",
+  "en": "deposit, to deposit",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "응원단",
+  "en": "cheering squad",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "입다",
+  "en": "to wear",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "의사",
+  "en": "doctor",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "입장권",
+  "en": "entry ticket",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "의약품",
+  "en": "medications",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "있다",
+  "en": "to exist",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "의자",
+  "en": "chair",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "이",
+  "en": "two",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "이",
+  "en": "tooth",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "이것",
+  "en": "this (thing)",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "자다",
+  "en": "to sleep",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "이날",
+  "en": "this day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "자리",
+  "en": "place",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "이동(하다)",
+  "en": "movement, to move",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "자매",
+  "en": "sisters",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "이름",
+  "en": "name",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "자원봉사",
+  "en": "volunteer",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "절하다",
+  "en": "to bow",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "자전거",
+  "en": "bicycle",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "점심",
+  "en": "afternoon",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "자주",
+  "en": "often",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "점원",
+  "en": "clerk",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "작년",
+  "en": "last year",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "접수(하다)",
+  "en": "registration, to register",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "작다",
+  "en": "to be small",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "접시",
+  "en": "plate",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "작성(하다)",
+  "en": "fill out, to fill out",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "젓가락",
+  "en": "chopsticks",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "잔",
+  "en": "cup",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "정리(하다)",
+  "en": "organization, to organize",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "잔액 조회",
+  "en": "balance inquiry",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "정말",
+  "en": "really/truly",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "잔치",
+  "en": "party",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "잘",
+  "en": "well",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "정월대보름",
+  "en": "daeboreum (full moon day of January)",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "잘생기다",
+  "en": "to be handsome",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "제기차기",
+  "en": "Jegichagi",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "잠깐",
+  "en": "for a moment",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "조금",
+  "en": "a little",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "잠바",
+  "en": "jacket",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "조깅(하다)",
+  "en": "jogging, to jog",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "잡수시다",
+  "en": "to eat (honorific)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "조리법",
+  "en": "cooking method",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "장난감",
+  "en": "toy",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "조용하다",
+  "en": "to be quiet",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "장례식",
+  "en": "funeral",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "조의금",
+  "en": "condolence money",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "장만(하다)",
+  "en": "preparation, to prepare",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "조카",
+  "en": "niece or nephew",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "장소",
+  "en": "place",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "졸리다",
+  "en": "to feel drowsy",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "장을 보다",
+  "en": "to go grocery shopping",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "좀",
+  "en": "please",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "장화",
+  "en": "rain boots",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "좁다",
+  "en": "to be narrow/small",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "재료",
+  "en": "ingredient",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "종교",
+  "en": "religion",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "재미없다",
+  "en": "to be uninteresting",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "종이",
+  "en": "paper",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "재미있다",
+  "en": "to be interesting",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "종이 가방",
+  "en": "paper bag",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "재활용품",
+  "en": "recyclable materials",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "좋다",
+  "en": "to be good",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "저/나",
+  "en": "I",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "좋아하다",
+  "en": "to like",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "저것",
+  "en": "that (thing over there)",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "주거",
+  "en": "housing",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "저기",
+  "en": "over there",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "주거 형태",
+  "en": "types of housing",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "저녁",
+  "en": "evening",
+  "page": 101,
+  "unit": 6
+ },
+ {
+  "word": "주거 환경",
+  "en": "residential environment",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "저울",
+  "en": "scale",
+  "page": 274,
+  "unit": 23
+ },
+ {
+  "word": "주다",
+  "en": "to give",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "저울에 올리다",
+  "en": "to place on a scale",
+  "page": 274,
+  "unit": 23
+ },
+ {
+  "word": "주로",
+  "en": "mainly",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "저장(하다)",
+  "en": "save, to save",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "주말",
+  "en": "weekend",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "저쪽",
+  "en": "that way",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "주무시다",
+  "en": "to sleep (honorific)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "저희",
+  "en": "we/our (humble form of 우리)",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "주방 세제",
+  "en": "dish soap",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "적다",
+  "en": "to be few",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "주사",
+  "en": "injection",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "전기밥솥",
+  "en": "electric rice cooker",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "주사를 놓다",
+  "en": "to give an injection",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "전날",
+  "en": "the day before",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "주사를 맞다",
+  "en": "to get an injection",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "전망",
+  "en": "view",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "주소",
+  "en": "address",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "전시품",
+  "en": "exhibits",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "주스",
+  "en": "juice",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "전자레인지",
+  "en": "microwave",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "주차(하다)",
+  "en": "parking, to park",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "전자제품",
+  "en": "electronics",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "주택",
+  "en": "house",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "전통",
+  "en": "tradition",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "주황색",
+  "en": "orange",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "전화(하다)",
+  "en": "call, to call",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "죽",
+  "en": "porridge",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "전화번호",
+  "en": "phone number",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "준비(하다)",
+  "en": "preparation, to prepare",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "절",
+  "en": "temple",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "준비반",
+  "en": "preparation class",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "부록",
+  "en": "어휘 색인 381 줄다리기 tug-of-war",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "차례상",
+  "en": "memorial table",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "중국",
+  "en": "China",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "차례상을 차리다",
+  "en": "to set up memorial table",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "중급",
+  "en": "intermediate",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "착하다",
+  "en": "to be nice",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "즐겁다",
+  "en": "to be enjoyable",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "참가(하다)",
+  "en": "participation, to participate in",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "증명(하다)",
+  "en": "proof, to prove",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "참가대상",
+  "en": "participation eligibility",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "증상",
+  "en": "symptoms",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "참가자",
+  "en": "participants",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "증정(하다)",
+  "en": "giving, to give",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "참석(하다)",
+  "en": "attendance, to attend",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "지갑",
+  "en": "wallet",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "참여(하다)",
+  "en": "participation, to participate in",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "지금",
+  "en": "now",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "창구",
+  "en": "counter",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "지나다",
+  "en": "to pass",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "창문",
+  "en": "window",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "지난달",
+  "en": "last month",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "채소",
+  "en": "vegetables",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "지난주",
+  "en": "last week",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "채팅(하다)",
+  "en": "chatting, to chat",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "지붕",
+  "en": "roof",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "책",
+  "en": "book",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "지키다",
+  "en": "to follow (rules)",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "책상",
+  "en": "desk",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "지폐",
+  "en": "banknote",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "처방(하다)",
+  "en": "prescription, to prescribe",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "지하",
+  "en": "underground",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "처방을 받다",
+  "en": "to receive a prescription",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "지하철",
+  "en": "subway",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "처방전",
+  "en": "prescription",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "지하철역",
+  "en": "subway station",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "처음",
+  "en": "first time",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "직업",
+  "en": "occupation",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "천",
+  "en": "thousand",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "진료(하다)",
+  "en": "a medical consultation, to provide a medical consultation",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "천천히",
+  "en": "slowly",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "첫 번째",
+  "en": "first",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "진료를 받다",
+  "en": "to receive a medical consultation",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "청바지",
+  "en": "jeans",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "진료실",
+  "en": "consultation room",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "청소(하다)",
+  "en": "clean, to clean",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "짐",
+  "en": "luggage",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "청소기",
+  "en": "vacuum cleaner",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "집",
+  "en": "house",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "체온을 재다",
+  "en": "to take one's temperature",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "집들이",
+  "en": "housewarming party",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "체크 카드",
+  "en": "debit card",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "집안일",
+  "en": "household chores",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "체험(하다)",
+  "en": "experience, to experience",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "집을 보다",
+  "en": "to view a house",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "초급",
+  "en": "beginner",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "짜다",
+  "en": "to be salty",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "초대(하다)",
+  "en": "invitation, to invite",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "짧다",
+  "en": "to be short",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "초대를 받다",
+  "en": "invitation, to be invited",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "쪽",
+  "en": "way",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "초록색",
+  "en": "green",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "쯤",
+  "en": "about/approximately",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "추다",
+  "en": "dance",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "찌다",
+  "en": "to steam",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "추석",
+  "en": "Chuseok",
+  "page": 318,
+  "unit": 27
+ },
+ {
+  "word": "찍다",
+  "en": "to take",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "축구(하다)",
+  "en": "soccer, to play soccer",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "찜질(하다)",
+  "en": "fomentation, to apply a heat compress",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "축의금",
+  "en": "congratulatory money",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "축하(하다)",
+  "en": "congratulations, to congratulate",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "출근 시간",
+  "en": "work start time",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "출근(하다)",
+  "en": "going to work, to go to work",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "출금(하다)",
+  "en": "money-withdrawal, to withdraw money",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "차갑다",
+  "en": "to be cold (for objects)",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "출발(하다)",
+  "en": "departure, to depart",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "차다",
+  "en": "to be cold",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "출퇴근 시간",
+  "en": "rush hour",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "차례를 지내다",
+  "en": "to hold a memorial service for ancestors",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "춥다",
+  "en": "to be cold",
+  "page": 111,
+  "unit": 7
+ },
+ {
+  "word": "취미",
+  "en": "hobby",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "층",
+  "en": "floor",
+  "page": 181,
+  "unit": 14
+ },
+ {
+  "word": "탁구장",
+  "en": "table tennis hall",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "치다",
+  "en": "to hit",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "탕수육",
+  "en": "sweet and sour pork",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "치료(하다)",
+  "en": "treatment, to provid treatment",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "태국",
+  "en": "Thailand",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "치료를 받다",
+  "en": "to receive treatment",
+  "page": 251,
+  "unit": 21
+ },
+ {
+  "word": "택배",
+  "en": "packages delivery service",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "치료법",
+  "en": "(medical) treatment",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "택시",
+  "en": "taxi",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "치마",
+  "en": "skirt",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "테니스",
+  "en": "tennis",
+  "page": 224,
+  "unit": 18
+ },
+ {
+  "word": "치킨",
+  "en": "chicken",
+  "page": 131,
+  "unit": 9
+ },
+ {
+  "word": "텔레비전",
+  "en": "television",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "친구",
+  "en": "friend",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "토(하다)",
+  "en": "vomit, to vomit",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "친절하다",
+  "en": "to be kind",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "토요일",
+  "en": "Saturday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "친척",
+  "en": "relative",
+  "page": 315,
+  "unit": 27
+ },
+ {
+  "word": "토픽(TOPIK)",
+  "en": "TOPIK",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "칠",
+  "en": "seven",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "통역(하다)",
+  "en": "interpretation, to interpret",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "칠순",
+  "en": "70th birthday",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "통장",
+  "en": "bankbook",
+  "page": 281,
+  "unit": 24
+ },
+ {
+  "word": "침대",
+  "en": "bed",
+  "page": 71,
+  "unit": 3
+ },
+ {
+  "word": "통장 정리",
+  "en": "bankbook update",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "침을 뱉다",
+  "en": "to spit",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "퇴근 시간",
+  "en": "work end time",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "퇴근(하다)",
+  "en": "leaving work, to leave work",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "튀기다",
+  "en": "to deep fry",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "트럭",
+  "en": "truck",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "특별하다",
+  "en": "to be special",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "캄보디아",
+  "en": "Cambodia",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "티셔츠",
+  "en": "t-shirt",
+  "page": 191,
+  "unit": 15
+ },
+ {
+  "word": "캔",
+  "en": "can",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "팀",
+  "en": "team",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "커피",
+  "en": "coffee",
+  "page": 84,
+  "unit": 4
+ },
+ {
+  "word": "커피숍",
+  "en": "coffee shop",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "컴퓨터",
+  "en": "computer",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "컵",
+  "en": "cup",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "파",
+  "en": "green onion",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "케이크",
+  "en": "cake",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "파란색",
+  "en": "blue",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "코",
+  "en": "nose",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "파스",
+  "en": "pain relief patch",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "코를 풀다",
+  "en": "to blow (one's) nose",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "파스를 붙이다",
+  "en": "to apply a pain relief patch",
+  "page": 264,
+  "unit": 22
+ },
+ {
+  "word": "콘도",
+  "en": "membership resort",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "파키스탄",
+  "en": "Pakistan",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "콘서트",
+  "en": "concert",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "팔",
+  "en": "eight",
+  "page": 94,
+  "unit": 5
+ },
+ {
+  "word": "콧물이 나다",
+  "en": "to have a runny nose",
+  "page": 261,
+  "unit": 22
+ },
+ {
+  "word": "팔",
+  "en": "arm",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "크다",
+  "en": "to be big",
+  "page": 141,
+  "unit": 10
+ },
+ {
+  "word": "팥죽",
+  "en": "red bean porridge",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "클럽",
+  "en": "club",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "팬",
+  "en": "fan",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "키가 작다",
+  "en": "to be short",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "펜션",
+  "en": "cottage/house rental",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "키가 크다",
+  "en": "to be tall",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "편리하다",
+  "en": "to be convenient",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "키르기스스탄",
+  "en": "Kyrgyzstan",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "편의 시설",
+  "en": "facilities",
+  "page": 204,
+  "unit": 16
+ },
+ {
+  "word": "킬로그램(kg)",
+  "en": "kilogram (kg)",
+  "page": 274,
+  "unit": 23
+ },
+ {
+  "word": "편의점",
+  "en": "convenience store",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "편지 봉투",
+  "en": "letter envelope",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "편찮으시다",
+  "en": "to be sick (honorific)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "편하다",
+  "en": "to be comfortable",
+  "page": 201,
+  "unit": 16
+ },
+ {
+  "word": "평일",
+  "en": "weekday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "타다",
+  "en": "to ride",
+  "page": 161,
+  "unit": 12
+ },
+ {
+  "word": "포크",
+  "en": "fork",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "타지키스탄",
+  "en": "Tajikistan",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "표",
+  "en": "ticket",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "탁구를 치다",
+  "en": "to play table tennis",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "풀다",
+  "en": "to unpack",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "부록",
+  "en": "어휘 색인 383 프라이팬 frying pan",
+  "page": 154,
+  "unit": 11
+ },
+ {
+  "word": "형",
+  "en": "older brother (to a younger brother)",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "프로",
+  "en": "professionnal",
+  "page": 341,
+  "unit": 30
+ },
+ {
+  "word": "형제",
+  "en": "brothers",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "프로그램",
+  "en": "programs",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "호수",
+  "en": "lake",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "플라스틱",
+  "en": "plastic",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "호텔",
+  "en": "hotel",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "피곤하다",
+  "en": "to be tired",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "홈페이지",
+  "en": "homepage",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "피시방",
+  "en": "PC room",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "화상 채팅",
+  "en": "video chat",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "피아노",
+  "en": "piano",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "화요일",
+  "en": "Tuesday",
+  "page": 91,
+  "unit": 5
+ },
+ {
+  "word": "피자",
+  "en": "pizza",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "화장실",
+  "en": "restroom",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "필리핀",
+  "en": "The Philippines",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "화장품",
+  "en": "cosmetics (skin care)",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "화폐",
+  "en": "currency",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "확인(하다)",
+  "en": "check, to check",
+  "page": 244,
+  "unit": 20
+ },
+ {
+  "word": "환갑",
+  "en": "60th birthday",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "환불(하다)",
+  "en": "refund, to refund",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "하늘색",
+  "en": "sky blue",
+  "page": 134,
+  "unit": 9
+ },
+ {
+  "word": "환승(하다)",
+  "en": "transfer, to transfer",
+  "page": 164,
+  "unit": 12
+ },
+ {
+  "word": "하다",
+  "en": "to do",
+  "page": 81,
+  "unit": 4
+ },
+ {
+  "word": "환율이 내리다",
+  "en": "to have a fall in the exchange rate",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "하루",
+  "en": "one day",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "환율이 오르다",
+  "en": "to have a rise in the exchange rate",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "하얀색",
+  "en": "white",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "환자",
+  "en": "patient",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "학생",
+  "en": "student",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "환전(하다)",
+  "en": "to exchange currency",
+  "page": 284,
+  "unit": 24
+ },
+ {
+  "word": "한가하다",
+  "en": "to not be busy",
+  "page": 174,
+  "unit": 13
+ },
+ {
+  "word": "활동(하다)",
+  "en": "activity, to move",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "한국",
+  "en": "Republic of Korea",
+  "page": 51,
+  "unit": 1
+ },
+ {
+  "word": "활발하다",
+  "en": "to be active",
+  "page": 124,
+  "unit": 8
+ },
+ {
+  "word": "한국어",
+  "en": "Korean language",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "회갑",
+  "en": "60th birthday",
+  "page": 314,
+  "unit": 27
+ },
+ {
+  "word": "한글날",
+  "en": "Hangeul Day",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "회사",
+  "en": "workplace",
+  "page": 74,
+  "unit": 3
+ },
+ {
+  "word": "한류",
+  "en": "Hallyu (the Korean Wave)",
+  "page": 344,
+  "unit": 30
+ },
+ {
+  "word": "회사원",
+  "en": "company employee",
+  "page": 54,
+  "unit": 1
+ },
+ {
+  "word": "한번",
+  "en": "once",
+  "page": 231,
+  "unit": 19
+ },
+ {
+  "word": "회색",
+  "en": "gray",
+  "page": 194,
+  "unit": 15
+ },
+ {
+  "word": "한복",
+  "en": "hanbok (traditional Korean clothing) 315 회원 가입 sign up one’s account",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "한식",
+  "en": "Korean food",
+  "page": 304,
+  "unit": 26
+ },
+ {
+  "word": "회원 탈퇴",
+  "en": "delete one’s account",
+  "page": 241,
+  "unit": 20
+ },
+ {
+  "word": "한옥",
+  "en": "hanok (traditional Korean house)",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "회화",
+  "en": "conversation",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "할머니",
+  "en": "grandmother",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "횡단보도",
+  "en": "crosswalk",
+  "page": 184,
+  "unit": 14
+ },
+ {
+  "word": "할아버지",
+  "en": "grandfather",
+  "page": 121,
+  "unit": 8
+ },
+ {
+  "word": "후추",
+  "en": "pepper",
+  "page": 234,
+  "unit": 19
+ },
+ {
+  "word": "함께",
+  "en": "together",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "훈련(하다)",
+  "en": "training, to train",
+  "page": 291,
+  "unit": 25
+ },
+ {
+  "word": "항공 우편",
+  "en": "air mail",
+  "page": 271,
+  "unit": 23
+ },
+ {
+  "word": "휴가",
+  "en": "vacation",
+  "page": 211,
+  "unit": 17
+ },
+ {
+  "word": "해수욕장",
+  "en": "beach",
+  "page": 214,
+  "unit": 17
+ },
+ {
+  "word": "휴게실",
+  "en": "lounge",
+  "page": 104,
+  "unit": 6
+ },
+ {
+  "word": "행동",
+  "en": "action",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "휴대 전화",
+  "en": "cell phone",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "행사",
+  "en": "event",
+  "page": 294,
+  "unit": 25
+ },
+ {
+  "word": "휴대폰",
+  "en": "cell phone",
+  "page": 61,
+  "unit": 2
+ },
+ {
+  "word": "행사(하다)",
+  "en": "event, to hold an event",
+  "page": 311,
+  "unit": 27
+ },
+ {
+  "word": "휴식",
+  "en": "relaxation",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "허리",
+  "en": "waist",
+  "page": 254,
+  "unit": 21
+ },
+ {
+  "word": "휴지",
+  "en": "toilet paper",
+  "page": 64,
+  "unit": 2
+ },
+ {
+  "word": "헌",
+  "en": "old",
+  "page": 151,
+  "unit": 11
+ },
+ {
+  "word": "흐리다",
+  "en": "to be cloudy",
+  "page": 114,
+  "unit": 7
+ },
+ {
+  "word": "헬스를 하다",
+  "en": "to work out",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "흔들다",
+  "en": "to wave",
+  "page": 334,
+  "unit": 29
+ },
+ {
+  "word": "헬스장",
+  "en": "gym",
+  "page": 171,
+  "unit": 13
+ },
+ {
+  "word": "흡연(하다)",
+  "en": "smoking, to smoke",
+  "page": 331,
+  "unit": 29
+ },
+ {
+  "word": "현관",
+  "en": "entrance",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "힘들다",
+  "en": "to be difficult",
+  "page": 220,
+  "unit": 18
+ },
+ {
+  "word": "현관문",
+  "en": "entrance door",
+  "page": 301,
+  "unit": 26
+ },
+ {
+  "word": "현금",
+  "en": "cash",
+  "page": 144,
+  "unit": 10
+ },
+ {
+  "word": "현금인출기",
+  "en": "(ATM) automated teller machine",
+  "page": 284,
+  "unit": 24
+ }
+]
