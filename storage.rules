@@ -1,0 +1,13 @@
+rules_version = '2';
+// 단어 오디오는 누구나 읽기만 가능. 쓰기는 관리자 키(tools/audio)로만.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /audios/words/{file} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /{all=**} {
+      allow read, write: if false;
+    }
+  }
+}

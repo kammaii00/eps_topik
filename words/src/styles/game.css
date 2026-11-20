@@ -1,0 +1,88 @@
+/* 레슨(게임) 화면 */
+.lesson { min-height: 100dvh; display: flex; flex-direction: column; position: relative; overflow: hidden;
+  background: radial-gradient(110% 70% at 50% 0%, color-mix(in srgb, var(--topic) 78%, #fff) 0%, var(--topic) 50%, color-mix(in srgb, var(--topic) 72%, #000) 100%); }
+.lesson-top { display: flex; align-items: center; gap: 12px; padding: calc(12px + env(safe-area-inset-top)) 16px 4px; }
+.lesson-body { flex: 1; display: flex; padding: 8px 18px calc(22px + env(safe-area-inset-bottom)); }
+.game { flex: 1; display: flex; flex-direction: column; align-items: center; animation: rise 0.35s both; }
+.prompt { margin: 8px 0 0; font-weight: 700; font-size: 15px; opacity: 0.9; text-align: center; }
+.question { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; min-height: 190px; }
+.q-word { font-size: 46px; font-weight: 900; padding: 10px 26px; border-radius: 22px; background: rgba(255, 255, 255, 0.14); letter-spacing: -0.5px; animation: pop 0.4s both; }
+.q-listen { display: flex; align-items: center; gap: 16px; animation: pop 0.4s both; }
+
+/* 4지선다 보기 */
+.tiles { width: 100%; display: grid; gap: 12px; }
+.emoji-tiles { grid-template-columns: repeat(2, 1fr); }
+.word-tiles { grid-template-columns: repeat(2, 1fr); }
+.tile { min-height: 112px; border-radius: 22px; background: #fff; color: #1b1740; display: grid; place-items: center; position: relative;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.16); animation: rise 0.35s both; transition: transform 0.12s, background 0.2s, opacity 0.2s; }
+.word-tiles .tile { min-height: 84px; }
+.tile:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.16); }
+.tile:disabled { cursor: default; }
+.tile-emoji { font-family: var(--emoji); font-size: 56px; line-height: 1; }
+.tile-emoji.sm { font-size: 38px; }
+.tile-word { font-size: 22px; font-weight: 800; }
+.tile.ok { background: var(--ok); color: #fff; animation: pop 0.3s both; }
+.tile.ok::after { content: '✓'; position: absolute; top: 8px; right: 12px; font-weight: 900; font-size: 20px; }
+.tile.ng { background: var(--ng); color: #fff; animation: shake 0.4s; }
+.tile.dim { opacity: 0.35; }
+
+/* 새 단어 소개 */
+.intro { justify-content: space-between; }
+.badge { margin-top: 6px; padding: 6px 14px; border-radius: 99px; background: rgba(255, 255, 255, 0.2); font-weight: 800; font-size: 14px; }
+.intro-card { display: flex; flex-direction: column; align-items: center; }
+.intro-ko { font-size: 48px; font-weight: 900; margin-top: 22px; letter-spacing: -0.5px; }
+.intro-mean { font-size: 19px; opacity: 0.9; margin-top: 2px; text-align: center; }
+.intro-speak { display: flex; gap: 14px; align-items: center; margin-top: 18px; }
+
+/* 짝 맞추기 */
+.match { justify-content: flex-start; }
+.match-grid { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: auto 0; }
+.match-col { display: grid; gap: 12px; }
+.mcard { min-height: 82px; border-radius: 20px; background: #fff; color: #1b1740; display: grid; place-items: center;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.16); animation: rise 0.35s both; transition: transform 0.15s, opacity 0.3s, background 0.2s; }
+.mcard.selected { background: var(--gold); transform: translateY(-3px) scale(1.03); }
+.mcard.ng { background: var(--ng); color: #fff; animation: shake 0.4s; }
+.mcard.matched { background: var(--ok); color: #fff; pointer-events: none; animation: vanish 0.45s 0.15s both; }
+@keyframes vanish { 0% { opacity: 1; transform: scale(1); } 40% { transform: scale(1.06); } 100% { opacity: 0; transform: scale(0.8); } }
+
+/* 글자 조합 */
+.spell-mean { font-size: 17px; opacity: 0.9; }
+.slots { display: flex; gap: 8px; justify-content: center; margin: 4px 0 22px; }
+.slot { width: 58px; height: 64px; border-radius: 16px; border: 2.5px dashed rgba(255, 255, 255, 0.55); font-size: 30px; font-weight: 900; color: #1b1740; transition: background 0.2s; }
+.slot.filled { background: #fff; border-style: solid; border-color: #fff; animation: pop 0.25s both; }
+.slots.ok .slot { background: var(--ok); border-color: var(--ok); color: #fff; }
+.slots.ng { animation: shake 0.4s; }
+.slots.ng .slot { background: var(--ng); border-color: var(--ng); color: #fff; }
+.syl-tiles { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; width: 100%; }
+.syl { width: 64px; height: 64px; border-radius: 18px; background: #fff; color: #1b1740; font-size: 28px; font-weight: 900; box-shadow: 0 5px 0 rgba(0, 0, 0, 0.16); animation: rise 0.3s both; transition: transform 0.12s, opacity 0.2s; }
+.syl:active { transform: translateY(3px); }
+.syl.gone { opacity: 0.15; pointer-events: none; transform: scale(0.9); }
+
+/* 정답 반짝임·오답 안내 */
+.flash-ok { position: absolute; left: 50%; bottom: calc(26px + env(safe-area-inset-bottom)); transform: translateX(-50%); padding: 12px 26px; border-radius: 99px;
+  background: var(--ok); font-weight: 900; font-size: 18px; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25); animation: pop 0.3s both; pointer-events: none; }
+.sheet.ng { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; color: #1b1740; z-index: 20; box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.25); }
+.sheet.ng .sheet-title { color: var(--ng); font-size: 16px; margin-bottom: 10px; }
+.sheet-answer { display: flex; align-items: center; gap: 14px; }
+.sheet-answer > div:nth-child(2) { flex: 1; }
+.sheet-ko { font-size: 26px; font-weight: 900; }
+.sheet-mean { color: #6b6890; }
+.sheet-answer .speak { background: #eeecf7; color: #1b1740; }
+.sheet.ng .drop { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); }
+
+@media (max-height: 640px) {
+  .question { min-height: 150px; }
+  .tile { min-height: 92px; }
+  .tile-emoji { font-size: 46px; }
+  .intro-ko { font-size: 40px; margin-top: 14px; }
+}
+
+/* 뜻 글자 보기 (이모지 없는 단어) */
+.mean-tiles { grid-template-columns: repeat(2, 1fr); }
+.mean-tiles .tile { min-height: 96px; padding: 10px 12px; }
+.tile-mean { font-size: 16px; font-weight: 700; line-height: 1.35; text-align: center; overflow-wrap: anywhere; }
+.tile-mean.sm { font-size: 13px; }
+.q-word.long { font-size: 32px; }
+.intro-ko.long { font-size: 34px; text-align: center; }
+.match .tile-word { font-size: 18px; padding: 0 6px; text-align: center; }
+.mcard { padding: 6px 8px; }

@@ -1,0 +1,23 @@
+{
+  "name": "eps-words-audio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "EPS 단어앱 오디오를 Gemini TTS로 만들어 Firebase Storage(angkorea)에 올리고, 로컬 화면에서 검수하는 도구 (Podo Speak 임포터 방식)",
+  "scripts": {
+    "generate": "tsx src/generate.ts",
+    "generate:dry": "tsx src/generate.ts --dry-run",
+    "review": "tsx src/review.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.11.0",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.2.0",
+    "firebase-admin": "^13.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

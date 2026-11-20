@@ -1,0 +1,592 @@
+[
+ {
+  "id": "u1",
+  "unit": 1,
+  "theme": "기본 생활",
+  "book": 1,
+  "emoji": "🙋",
+  "ko": "자기소개",
+  "km": "ការណែនាំខ្លួន",
+  "en": "Self-introduction"
+ },
+ {
+  "id": "u2",
+  "unit": 2,
+  "theme": "기본 생활",
+  "book": 1,
+  "emoji": "🎒",
+  "ko": "생활용품",
+  "km": "របស់ប្រើប្រាស់",
+  "en": "Daily items"
+ },
+ {
+  "id": "u3",
+  "unit": 3,
+  "theme": "기본 생활",
+  "book": 1,
+  "emoji": "🏠",
+  "ko": "위치와 장소",
+  "km": "ទីតាំង និងទីកន្លែង",
+  "en": "Places"
+ },
+ {
+  "id": "u4",
+  "unit": 4,
+  "theme": "기본 생활",
+  "book": 1,
+  "emoji": "📖",
+  "ko": "동작과 사물",
+  "km": "សកម្មភាព និងវត្ថុ",
+  "en": "Actions & things"
+ },
+ {
+  "id": "u5",
+  "unit": 5,
+  "theme": "기본 생활",
+  "book": 1,
+  "emoji": "📅",
+  "ko": "날짜와 요일",
+  "km": "កាលបរិច្ឆេទ និងថ្ងៃ",
+  "en": "Dates & days"
+ },
+ {
+  "id": "u6",
+  "unit": 6,
+  "theme": "기본 생활",
+  "book": 1,
+  "emoji": "⏰",
+  "ko": "하루 일과",
+  "km": "ទម្លាប់ប្រចាំថ្ងៃ",
+  "en": "Daily routine"
+ },
+ {
+  "id": "u7",
+  "unit": 7,
+  "theme": "기본 생활",
+  "book": 1,
+  "emoji": "🌤️",
+  "ko": "계절과 날씨",
+  "km": "រដូវ និងអាកាសធាតុ",
+  "en": "Seasons & weather"
+ },
+ {
+  "id": "u8",
+  "unit": 8,
+  "theme": "기본 생활",
+  "book": 1,
+  "emoji": "👨‍👩‍👧",
+  "ko": "가족과 친구",
+  "km": "គ្រួសារ និងមិត្តភក្តិ",
+  "en": "Family & friends"
+ },
+ {
+  "id": "u9",
+  "unit": 9,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "🍜",
+  "ko": "음식 주문",
+  "km": "ការកុម្ម៉ង់អាហារ",
+  "en": "Ordering food"
+ },
+ {
+  "id": "u10",
+  "unit": 10,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "🛍️",
+  "ko": "물건 구입",
+  "km": "ការទិញទំនិញ",
+  "en": "Shopping"
+ },
+ {
+  "id": "u11",
+  "unit": 11,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "🧹",
+  "ko": "집안일",
+  "km": "ការងារផ្ទះ",
+  "en": "Housework"
+ },
+ {
+  "id": "u12",
+  "unit": 12,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "🚌",
+  "ko": "대중교통",
+  "km": "មធ្យោបាយសាធារណៈ",
+  "en": "Public transport"
+ },
+ {
+  "id": "u13",
+  "unit": 13,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "⚽",
+  "ko": "주말 활동",
+  "km": "សកម្មភាពចុងសប្ដាហ៍",
+  "en": "Weekend activities"
+ },
+ {
+  "id": "u14",
+  "unit": 14,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "🧭",
+  "ko": "길 찾기",
+  "km": "ការរកផ្លូវ",
+  "en": "Finding the way"
+ },
+ {
+  "id": "u15",
+  "unit": 15,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "👕",
+  "ko": "옷차림",
+  "km": "សម្លៀកបំពាក់",
+  "en": "Clothing"
+ },
+ {
+  "id": "u16",
+  "unit": 16,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "🏘️",
+  "ko": "집 구하기",
+  "km": "ការរកផ្ទះ",
+  "en": "Finding a home"
+ },
+ {
+  "id": "u17",
+  "unit": 17,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "🏖️",
+  "ko": "휴가",
+  "km": "ថ្ងៃឈប់សម្រាក",
+  "en": "Vacation"
+ },
+ {
+  "id": "u18",
+  "unit": 18,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "🎸",
+  "ko": "취미",
+  "km": "ចំណង់ចំណូលចិត្ត",
+  "en": "Hobbies"
+ },
+ {
+  "id": "u19",
+  "unit": 19,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "🍳",
+  "ko": "요리",
+  "km": "ការចម្អិនម្ហូប",
+  "en": "Cooking"
+ },
+ {
+  "id": "u20",
+  "unit": 20,
+  "theme": "일상 생활",
+  "book": 1,
+  "emoji": "📱",
+  "ko": "인터넷과 스마트폰",
+  "km": "អ៊ីនធឺណិត និងស្មាតហ្វូន",
+  "en": "Internet & phone"
+ },
+ {
+  "id": "u21",
+  "unit": 21,
+  "theme": "공공 기관",
+  "book": 1,
+  "emoji": "🏥",
+  "ko": "병원",
+  "km": "មន្ទីរពេទ្យ",
+  "en": "Hospital"
+ },
+ {
+  "id": "u22",
+  "unit": 22,
+  "theme": "공공 기관",
+  "book": 1,
+  "emoji": "💊",
+  "ko": "약국",
+  "km": "ឱសថស្ថាន",
+  "en": "Pharmacy"
+ },
+ {
+  "id": "u23",
+  "unit": 23,
+  "theme": "공공 기관",
+  "book": 1,
+  "emoji": "📮",
+  "ko": "우체국",
+  "km": "ប្រៃសណីយ៍",
+  "en": "Post office"
+ },
+ {
+  "id": "u24",
+  "unit": 24,
+  "theme": "공공 기관",
+  "book": 1,
+  "emoji": "🏦",
+  "ko": "은행",
+  "km": "ធនាគារ",
+  "en": "Bank"
+ },
+ {
+  "id": "u25",
+  "unit": 25,
+  "theme": "공공 기관",
+  "book": 1,
+  "emoji": "🤝",
+  "ko": "외국인 근로자 지원 기관",
+  "km": "មជ្ឈមណ្ឌលគាំទ្រពលករបរទេស",
+  "en": "Worker support centers"
+ },
+ {
+  "id": "u26",
+  "unit": 26,
+  "theme": "한국 문화의 이해",
+  "book": 1,
+  "emoji": "🥢",
+  "ko": "한국의 주거 문화와 음식 문화",
+  "km": "លំនៅដ្ឋាន និងអាហារកូរ៉េ",
+  "en": "Korean homes & food"
+ },
+ {
+  "id": "u27",
+  "unit": 27,
+  "theme": "한국 문화의 이해",
+  "book": 1,
+  "emoji": "🎉",
+  "ko": "한국의 기념일",
+  "km": "ទិវាពិសេស និងបុណ្យកូរ៉េ",
+  "en": "Korean holidays"
+ },
+ {
+  "id": "u29",
+  "unit": 29,
+  "theme": "한국 문화의 이해",
+  "book": 1,
+  "emoji": "🙇",
+  "ko": "한국의 예절",
+  "km": "សុជីវធម៌កូរ៉េ",
+  "en": "Korean etiquette"
+ },
+ {
+  "id": "u30",
+  "unit": 30,
+  "theme": "한국 문화의 이해",
+  "book": 1,
+  "emoji": "🎤",
+  "ko": "한국의 대중문화",
+  "km": "វប្បធម៌ប្រជាប្រិយកូរ៉េ",
+  "en": "Korean pop culture"
+ },
+ {
+  "id": "u31",
+  "unit": 31,
+  "theme": "직장 문화",
+  "book": 2,
+  "emoji": "👔",
+  "ko": "복장과 근무 태도",
+  "km": "សម្លៀកបំពាក់ និងអាកប្បកិរិយាការងារ",
+  "en": "Attire & attitude"
+ },
+ {
+  "id": "u32",
+  "unit": 32,
+  "theme": "직장 문화",
+  "book": 2,
+  "emoji": "🍽️",
+  "ko": "회사 시설 사용",
+  "km": "ការប្រើសម្ភារៈក្រុមហ៊ុន",
+  "en": "Company facilities"
+ },
+ {
+  "id": "u33",
+  "unit": 33,
+  "theme": "직장 문화",
+  "book": 2,
+  "emoji": "🧑‍🤝‍🧑",
+  "ko": "동료와의 관계",
+  "km": "ទំនាក់ទំនងជាមួយមិត្តរួមការងារ",
+  "en": "Coworkers"
+ },
+ {
+  "id": "u34",
+  "unit": 34,
+  "theme": "직장 문화",
+  "book": 2,
+  "emoji": "🛡️",
+  "ko": "성희롱 및 성추행 예방",
+  "km": "ការបង្ការការបៀតបៀនផ្លូវភេទ",
+  "en": "Preventing harassment"
+ },
+ {
+  "id": "u35",
+  "unit": 35,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🧰",
+  "ko": "작업장 관리",
+  "km": "ការគ្រប់គ្រងកន្លែងធ្វើការ",
+  "en": "Workplace management"
+ },
+ {
+  "id": "u36",
+  "unit": 36,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "📦",
+  "ko": "출하 관리",
+  "km": "ការគ្រប់គ្រងការដឹកចេញ",
+  "en": "Shipping"
+ },
+ {
+  "id": "u37",
+  "unit": 37,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "⚙️",
+  "ko": "기계 가공",
+  "km": "ការកែច្នៃដោយម៉ាស៊ីន",
+  "en": "Machining"
+ },
+ {
+  "id": "u38",
+  "unit": 38,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🔩",
+  "ko": "기계 조립",
+  "km": "ការដំឡើងម៉ាស៊ីន",
+  "en": "Machine assembly"
+ },
+ {
+  "id": "u39",
+  "unit": 39,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🔨",
+  "ko": "금속 가공",
+  "km": "ការកែច្នៃលោហៈ",
+  "en": "Metalworking"
+ },
+ {
+  "id": "u40",
+  "unit": 40,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "⚖️",
+  "ko": "플라스틱 고무 성형",
+  "km": "ប្លាស្ទិក និងកៅស៊ូ",
+  "en": "Plastic & rubber"
+ },
+ {
+  "id": "u41",
+  "unit": 41,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🧶",
+  "ko": "섬유 제조",
+  "km": "ការផលិតវាយនភណ្ឌ",
+  "en": "Textiles"
+ },
+ {
+  "id": "u42",
+  "unit": 42,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🪚",
+  "ko": "가구 제작",
+  "km": "ការផលិតគ្រឿងសង្ហារិម",
+  "en": "Furniture making"
+ },
+ {
+  "id": "u43",
+  "unit": 43,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🏗️",
+  "ko": "건축 시공",
+  "km": "ការសាងសង់អគារ",
+  "en": "Building construction"
+ },
+ {
+  "id": "u44",
+  "unit": 44,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🚧",
+  "ko": "토목 시공",
+  "km": "ការសាងសង់ផ្លូវ និងប្រព័ន្ធទឹក",
+  "en": "Civil engineering"
+ },
+ {
+  "id": "u45",
+  "unit": 45,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🌾",
+  "ko": "농작물 재배",
+  "km": "ការដាំដំណាំ",
+  "en": "Growing crops"
+ },
+ {
+  "id": "u46",
+  "unit": 46,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🐄",
+  "ko": "사육 관리",
+  "km": "ការចិញ្ចឹមសត្វ",
+  "en": "Raising livestock"
+ },
+ {
+  "id": "u47",
+  "unit": 47,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🎣",
+  "ko": "연안 어업과 양식",
+  "km": "នេសាទ និងការចិញ្ចឹមត្រី",
+  "en": "Fishing & fish farming"
+ },
+ {
+  "id": "u48",
+  "unit": 48,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🚢",
+  "ko": "선체 건조",
+  "km": "ការសាងសង់នាវា",
+  "en": "Shipbuilding"
+ },
+ {
+  "id": "u49",
+  "unit": 49,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "⛏️",
+  "ko": "광물 자원 개발 생산",
+  "km": "ការជីករ៉ែ",
+  "en": "Mining"
+ },
+ {
+  "id": "u50",
+  "unit": 50,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🌳",
+  "ko": "산림 자원 조성",
+  "km": "ព្រៃឈើ",
+  "en": "Forestry"
+ },
+ {
+  "id": "u51",
+  "unit": 51,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🏨",
+  "ko": "숙박 서비스",
+  "km": "សេវាស្នាក់នៅ",
+  "en": "Hotel service"
+ },
+ {
+  "id": "u52",
+  "unit": 52,
+  "theme": "직무 한국어",
+  "book": 2,
+  "emoji": "🔪",
+  "ko": "음식 조리",
+  "km": "ការចម្អិនអាហារ",
+  "en": "Food preparation"
+ },
+ {
+  "id": "u53",
+  "unit": 53,
+  "theme": "산업 안전 및 보건",
+  "book": 2,
+  "emoji": "⚠️",
+  "ko": "산업 안전 및 보건 표지",
+  "km": "ស្លាកសញ្ញាសុវត្ថិភាព",
+  "en": "Safety signs"
+ },
+ {
+  "id": "u54",
+  "unit": 54,
+  "theme": "산업 안전 및 보건",
+  "book": 2,
+  "emoji": "⛑️",
+  "ko": "산업 안전 및 보건 수칙",
+  "km": "វិធានសុវត្ថិភាព",
+  "en": "Safety rules"
+ },
+ {
+  "id": "u55",
+  "unit": 55,
+  "theme": "산업 안전 및 보건",
+  "book": 2,
+  "emoji": "🦺",
+  "ko": "산업 안전 및 위생 장비",
+  "km": "ឧបករណ៍សុវត្ថិភាព",
+  "en": "Safety equipment"
+ },
+ {
+  "id": "u56",
+  "unit": 56,
+  "theme": "산업 안전 및 보건",
+  "book": 2,
+  "emoji": "🚑",
+  "ko": "산업 재해 및 응급 처치",
+  "km": "គ្រោះថ្នាក់ និងសង្គ្រោះបឋម",
+  "en": "Accidents & first aid"
+ },
+ {
+  "id": "u57",
+  "unit": 57,
+  "theme": "법령 및 제도",
+  "book": 2,
+  "emoji": "📋",
+  "ko": "고용허가제",
+  "km": "ប្រព័ន្ធ EPS",
+  "en": "Employment Permit System"
+ },
+ {
+  "id": "u58",
+  "unit": 58,
+  "theme": "법령 및 제도",
+  "book": 2,
+  "emoji": "💵",
+  "ko": "근로기준법",
+  "km": "ច្បាប់ស្តង់ដារការងារ",
+  "en": "Labor standards"
+ },
+ {
+  "id": "u59",
+  "unit": 59,
+  "theme": "법령 및 제도",
+  "book": 2,
+  "emoji": "🛂",
+  "ko": "출입국 관리법",
+  "km": "ច្បាប់អន្តោប្រវេសន៍",
+  "en": "Immigration law"
+ },
+ {
+  "id": "u60",
+  "unit": 60,
+  "theme": "법령 및 제도",
+  "book": 2,
+  "emoji": "☂️",
+  "ko": "근로자 보험",
+  "km": "ធានារ៉ាប់រងពលករ",
+  "en": "Worker insurance"
+ }
+]

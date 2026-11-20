@@ -1,16 +1,26 @@
-# EPS 모의고사 프로젝트 요약
+# EPS-TOPIK 학습 프로젝트 요약 (단어앱 + 모의고사)
 
 ## 💡 1. 프로젝트 개요
-* **목적:** 한국 취업을 준비하는 캄보디아인이 실제 EPS-TOPIK CBT와 같은 화면·형식(40문항, 50분)으로 모의고사를 풀고, 점수·순위·약점을 확인하게 한다. 전국 모의고사로 사람을 먼저 모으는 것이 1단계 목표.
+* **현재 유인 도구:** Drops 스타일 무료 단어 웹앱(`words/`)으로 사람을 모으고 연락처·페인포인트를 수집한다. 모의고사(`web/`)는 단어앱 이후의 후속 기능.
+* **모의고사 목적:** 한국 취업을 준비하는 캄보디아인이 실제 EPS-TOPIK CBT와 같은 화면·형식(40문항, 50분)으로 모의고사를 풀고, 점수·순위·약점을 확인하게 한다. 전국 모의고사로 사람을 먼저 모으는 것이 1단계 목표.
 * **주요 타겟:** EPS-TOPIK을 준비하는 캄보디아 청년(저사양 안드로이드 휴대폰, 크메르어 사용), 현지 한국어 학원·강사
 
 ## 🛠 2. 기술 스택
-* **Frontend:** React 18 + TypeScript + Vite (`web/`)
+* **Frontend:** React 18 + TypeScript + Vite (`words/` 단어앱, `web/` 모의고사 — 별도 앱)
 * **Backend:** Firebase 예정 (Firestore, Auth[구글·텔레그램], Cloud Functions 서버 채점, Hosting) — 아직 연결 전
 * **콘텐츠 도구:** Python 3 (`pipeline/`: HWP·PDF 추출, OCR, SVG 그림 생성, 세트 검사)
 * **음성:** 시제품은 기기 내장 TTS(Web Speech API), 운영은 Google Cloud TTS로 만든 MP3 예정
 
 ## ✨ 3. 핵심 기능 목록
+### 단어앱 (`words/`)
+* **주제 13개·단어 160여 개:** 표준교재 어휘 중 이모지로 표현 가능한 단어 (한국어·이모지·크메르어·영어·교재 과)
+* **게임 6종:** 새 단어 카드, 그림 고르기, 단어 고르기, 듣고 고르기, 짝 맞추기, 글자(음절) 조합
+* **레슨 흐름:** 새 단어 4개 → 소개·그림 고르기 → 짝 맞추기 → 듣기·글자 조합 섞어서 출제, 틀린 문제는 뒤에 다시 출제
+* **간격 반복:** 단어별 숙련도 0~6, 복습 간격 0·1·2·4·7·15·30일, 홈에서 '복습하기'
+* **동기 장치:** 연속 학습일, 하루 5분 목표 링, 효과음(Web Audio)·진동, 완료 화면 꽃가루
+* **음성:** 기기 한국어 TTS(보통·느리게)
+* **화면 언어:** 크메르어(기본)·영어·한국어, 뜻 언어 크메르어/영어 선택. 진도는 localStorage
+### 모의고사 (`web/`)
 * **CBT 시험 흐름:** 응시자 정보 → 유의사항 → 소리 확인 → 대기 → 읽기(25분) → 듣기 안내 → 듣기(25분) → 제출
 * **공식 화면과 같은 배치:** 오른쪽 답안 패널(답안 제출, 읽기·듣기 남은 시간, 답안표, 이전/다음), 글자 크기·음량 조절
 * **듣기 자동 진행:** 문항마다 두 번 재생 → 10초 답 시간 → 자동으로 다음 문항, 선택지를 음성으로 읽는 문항 지원
@@ -34,7 +44,17 @@
  ┃ ┣ 📂 media/                 # svg_templates.py(달력·가격표·작업지시서·그래프·안내문·간판), svg_lint.py
  ┃ ┣ 📜 validate_exam.py       # 세트 형식·정답 분포 검사
  ┃ ┗ 📂 data/textbook/         # curriculum.json(60과), tb1_vocab.json, tb2_vocab.json
- ┗ 📂 web/                     # 웹앱
+ ┣ 📂 words/                   # 단어앱 (Drops 스타일, 무료 유인 도구)
+ ┃ ┗ 📂 src/
+ ┃   ┣ 📜 App.tsx              # 화면 전환(홈→주제→레슨→완료), 레슨 생성
+ ┃   ┣ 📂 data/                # topics.ts(주제·색), words.ts(단어 원자료)
+ ┃   ┣ 📂 lib/                 # srs(간격 반복), lesson(단계 구성), storage, speech, sfx, i18n, random
+ ┃   ┣ 📂 state/               # useProgress: 진도 읽기·저장
+ ┃   ┣ 📂 games/               # IntroCard, ChoiceGame(3종), MatchPairs, SpellTiles
+ ┃   ┣ 📂 screens/             # Home, Topic, Lesson, Done, SettingsSheet
+ ┃   ┣ 📂 components/          # ui.tsx: 물방울 이모지, 스피커, 링·막대 진행, 숙련도 점
+ ┃   ┗ 📂 styles/              # base(색·공통), home(홈·주제·완료), game(레슨)
+ ┗ 📂 web/                     # 모의고사 웹앱
    ┣ 📂 scripts/               # sync-content.mjs: content → public/content 복사(그림 이름 해시화)
    ┗ 📂 src/
      ┣ 📜 App.tsx              # 단계별 화면 전환, 저장·채점 연결
@@ -49,6 +69,12 @@
 ```
 
 ## 🗺 5. 화면 구성 및 네비게이션
+### 단어앱
+* **홈:** 연속 학습일·외운 단어·오늘 5분 링, 복습 카드, 주제 타일 -> 주제 / 복습 레슨 / 설정
+* **주제:** 단어 목록(눌러서 듣기, 숙련도 점), 시작 -> 레슨
+* **레슨:** 진행 막대, 게임 단계, 정답 표시·오답 안내 시트 -> 완료
+* **완료:** 정답률·시간·배운 단어 -> 주제 / 홈
+### 모의고사
 * **시작 화면:** 시험 소개, 시작/이어서 풀기 -> 응시자 정보
 * **응시자 정보 → 유의사항 → 소리 확인 → 대기(5초):** 공식 CBT 순서 -> 읽기
 * **읽기:** 1~20번 자유 이동, 답안표 번호로 이동, 마지막에서 [다음] → 확인 창 -> 듣기 안내
@@ -58,10 +84,21 @@
 * **해설:** 문항별 내 답·정답·해설·듣기 대본 -> 결과
 
 ## 🔄 6. 데이터 흐름 및 아키텍처
+* **단어앱:** words.ts 원자료 → lesson.ts 가 레슨 단계 생성 → 게임 결과(단어별 맞힘) → srs.applyLesson 으로 숙련도·연속일·학습 시간 갱신 → localStorage. 다음: Firebase·텔레그램 로그인, 설문 연결
+* **모의고사:**
 * 원본 자료(공개문제·교재) → `pipeline/extract` → 출제 범위 데이터(curriculum, 어휘 목록) → AI 출제 → `content/exams/<세트>` → `validate_exam.py` + 블라인드 풀이 검수 → 사람 검수
 * `npm run content`가 세트와 그림을 `web/public/content`로 복사(그림 이름 해시화) → 웹은 `exam.json`만 받아 시험 진행
 * 시험 상태는 `useReducer`(state/examState.ts)로 관리, 1초마다 tick, 진행 상황은 localStorage에 저장
 * 제출 후 `answers.json`을 받아 브라우저에서 채점(시제품). 운영에서는 Cloud Functions가 채점하고 정답은 브라우저로 보내지 않는다
 
+## 🔤 단어앱 (words/) 확장 — 2026-11-20
+* **데이터:** 교재 1~60과 전체 2,202단어 (`pipeline/vocab/build_words.py` → `words/src/data/words.json`, `topics.json`). 이모지 없는 단어(1,530개)는 뜻 카드로 학습.
+* **레슨:** 4단어씩. 남은 새 단어가 4개 미만이면 약한 복습 단어로 채움 (`lib/srs.ts`).
+* **오디오:** `audios/words/{키}.m4a` (angkorea Storage 공개 읽기). 키 = 읽는 글자 sha1 앞 16자. 없으면 기기 TTS.
+* **오디오 도구 `tools/audio/`:** Gemini TTS(Vertex, podo-speak 키)로 생성 `npm run generate`, 검수 화면 `npm run review` (127.0.0.1:5180). 검수 결과 `content/audio_review.json`.
+* **호스팅:** Firebase Hosting(angkorea) — `firebase.json` public = `words/dist`. 배포 `firebase deploy --only hosting,storage`.
+
 ## 📝 7. 최근 주요 업데이트 내역
+* [2026-11-20]: 단어앱 전체 2,202단어·뜻 카드, TTS 오디오 생성·검수 도구, Firebase 호스팅 설정 추가
+* [2026-11-20]: 유인 도구를 단어앱으로 전환 — `words/` 신설(주제 13개·단어 160여 개, 게임 6종, 간격 반복, 연속 학습일·5분 목표)
 * [2026-10-15]: 0~1단계 완료 — 자료 추출(공개문제·교재 60과·어휘 2,200여 개), 40칸 설계도, 제1회 세트(S001) 40문항·그림 44개, 블라인드 검수 반영, CBT 시험 화면 시제품(PC·휴대폰)
