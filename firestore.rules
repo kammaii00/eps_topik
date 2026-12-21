@@ -1,0 +1,24 @@
+rules_version = '2';
+// users: 본인 문서만 읽기. 앱은 설문·진도만 고칠 수 있다 (텔레그램 정보·전화번호는 서버만 씀)
+// reports: 누구나 오류 신고를 남길 수 있지만 모양·길이를 검사한다
+// tg_logins: 서버 전용
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['survey', 'surveyAt', 'progress', 'progressAt', 'ui']);
+    }
+    match /reports/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['kind', 'message', 'wordId', 'wordKo', 'topicId', 'ui', 'uid', 'url', 'ua', 'createdAt'])
+        && request.resource.data.kind in ['translation', 'audio', 'picture', 'other']
+        && request.resource.data.message is string && request.resource.data.message.size() <= 500
+        && request.resource.data.createdAt == request.time
+        && (!('uid' in request.resource.data) || request.resource.data.uid == null
+            || (request.auth != null && request.resource.data.uid == request.auth.uid));
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

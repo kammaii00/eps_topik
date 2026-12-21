@@ -11,6 +11,7 @@ import type { Step } from '../lib/lesson';
 import { remakeStep, stepWords, stepWordIds } from '../lib/lesson';
 import { sfxCorrect, sfxDone, sfxWrong } from '../lib/sfx';
 import { preloadWords, stopSpeech } from '../lib/speech';
+import type { Word } from '../data/words';
 
 export interface LessonSummary {
   results: Record<string, boolean>; // 단어별 최종 맞힘 여부
@@ -26,10 +27,11 @@ interface Props {
   mean: MeanLang;
   onFinish: (s: LessonSummary) => void;
   onQuit: () => void;
+  onReport: (words: Word[]) => void;
 }
 
 // 레슨 진행 화면: 단계를 하나씩 보여 주고, 틀린 문제는 뒤에 다시 낸다
-export default function LessonScreen({ steps, color, ui, mean, onFinish, onQuit }: Props) {
+export default function LessonScreen({ steps, color, ui, mean, onFinish, onQuit, onReport }: Props) {
   const [queue, setQueue] = useState<Step[]>(steps);
   const [idx, setIdx] = useState(0);
   const [fb, setFb] = useState<null | { ok: boolean; step: Step }>(null);
@@ -92,6 +94,7 @@ export default function LessonScreen({ steps, color, ui, mean, onFinish, onQuit 
       <header className="lesson-top">
         <button type="button" className="icon-btn" onClick={() => setAskQuit(true)} aria-label={t(ui, 'quit')}>✕</button>
         <Bar value={idx / queue.length} className="light" />
+        <button type="button" className="icon-btn flag" onClick={() => onReport(stepWords(step))} aria-label={t(ui, 'report')}>🚩</button>
       </header>
 
       <main className="lesson-body" key={idx}>

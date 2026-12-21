@@ -1,0 +1,16 @@
+// 봇이 보내는 문구 (크메르어 먼저, 영어 함께). ※ 크메르어는 원어민 검수 전
+export const MSG = {
+  loginOk: '✅ <b>ចូលគណនីបានជោគជ័យ!</b>\nសូមត្រឡប់ទៅកម្មវិធីវិញ ដើម្បីរៀនបន្ត។\n\n✅ <b>Logged in!</b> Go back to the app to continue.',
+  loginExpired: '⏰ តំណនេះផុតកំណត់ហើយ។ សូមចុច "ចូលតាម Telegram" ម្ដងទៀតនៅក្នុងកម្មវិធី។\n\n⏰ This login link has expired. Please tap "Log in with Telegram" in the app again.',
+  backToApp: '↩️ ត្រឡប់ទៅកម្មវិធី / Back to the app',
+  askPhone:
+    '📱 ចែករំលែកលេខទូរស័ព្ទ ដើម្បីទទួលព័ត៌មានថ្មីៗ និងការរំលឹករៀន (មិនបង្ខំ)។\n\n📱 Share your phone number to get study reminders and news (optional).',
+  phoneButton: '📱 ចែករំលែកលេខទូរស័ព្ទ / Share phone',
+  phoneThanks: '🙏 អរគុណ! យើងបានទទួលលេខរបស់អ្នកហើយ។\n\n🙏 Thank you! We saved your number.',
+  phoneNotYours: '⚠️ សូមចែករំលែកលេខរបស់អ្នកផ្ទាល់ ដោយចុចប៊ូតុងខាងក្រោម។\n\n⚠️ Please share your own number with the button below.',
+  welcome:
+    '👋 សួស្ដី! រៀនពាក្យ EPS-TOPIK ២,២០២ ពាក្យ ឥតគិតថ្លៃ ដូចលេងហ្គេម។\n\n👋 Hi! Learn 2,202 EPS-TOPIK words for free, like a game.',
+  openApp: '🎮 ចាប់ផ្ដើមរៀន / Start learning',
+  deleteAsk: 'ដើម្បីលុបគណនី និងទិន្នន័យទាំងអស់ សូមផ្ញើ /deleteconfirm\n\nTo delete your account and all data, send /deleteconfirm',
+  deleted: '🗑️ គណនី និងទិន្នន័យរបស់អ្នកត្រូវបានលុបហើយ។\n\n🗑️ Your account and data have been deleted.',
+} as const;

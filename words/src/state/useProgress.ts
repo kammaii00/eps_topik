@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { applyLesson } from '../lib/srs';
 import { setSfxEnabled } from '../lib/sfx';
 import type { Progress, Settings } from '../lib/storage';
-import { loadProgress, saveProgress } from '../lib/storage';
+import { dateKey, loadProgress, saveProgress } from '../lib/storage';
 
 // 학습 진도를 읽고 바꾸는 React 훅. 바뀔 때마다 자동 저장한다.
 export function useProgress() {
@@ -24,5 +24,10 @@ export function useProgress() {
     setProgress((p) => ({ ...p, settings: { ...p.settings, ...patch } }));
   }, []);
 
-  return { progress, finishLesson, updateSettings };
+  // 서버에서 받은 진도로 바꾼다 (오늘 학습 시간은 날짜가 같을 때만 이어받음)
+  const replaceProgress = useCallback((p: Progress) => {
+    setProgress({ ...p, today: p.today?.date === dateKey() ? p.today : { date: dateKey(), ms: 0 } });
+  }, []);
+
+  return { progress, finishLesson, updateSettings, replaceProgress };
 }

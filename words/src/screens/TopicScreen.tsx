@@ -12,10 +12,11 @@ interface Props {
   progress: Progress;
   onStart: () => void;
   onBack: () => void;
+  onReport: () => void;
 }
 
 // 주제 화면: 큰 이모지와 진도, 단어 목록(눌러서 듣기), 시작 단추
-export default function TopicScreen({ topicId, progress, onStart, onBack }: Props) {
+export default function TopicScreen({ topicId, progress, onStart, onBack, onReport }: Props) {
   const tp = topicById(topicId);
   const { ui, mean } = progress.settings;
   const ws = wordsOfTopic(topicId);
@@ -25,7 +26,10 @@ export default function TopicScreen({ topicId, progress, onStart, onBack }: Prop
   return (
     <div className="topic" style={style}>
       <header className="topic-hero">
-        <button type="button" className="icon-btn" onClick={onBack} aria-label={t(ui, 'home')}>‹</button>
+        <button type="button" className="icon-btn hero-back" onClick={onBack} aria-label={t(ui, 'home')}>
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        </button>
+        <button type="button" className="icon-btn hero-flag" onClick={onReport} aria-label={t(ui, 'report')}>🚩</button>
         <div className="hero-emoji pop-in">{tp.emoji}</div>
         <small className="hero-unit">{tp.unit}과 · Lesson {tp.unit}</small>
         <h1>{tp.ko}</h1>

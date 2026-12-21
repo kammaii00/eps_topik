@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import type { MeanLang, UiLang } from '../lib/i18n';
 import { t } from '../lib/i18n';
 import type { Settings } from '../lib/storage';
@@ -6,6 +7,7 @@ interface Props {
   settings: Settings;
   onChange: (patch: Partial<Settings>) => void;
   onClose: () => void;
+  accountSlot?: ReactNode; // 계정 칸 (로그인·전화번호·로그아웃)
 }
 
 const UI_LANGS: { id: UiLang; label: string }[] = [
@@ -19,7 +21,7 @@ const MEAN_LANGS: { id: MeanLang; label: string }[] = [
 ];
 
 // 아래에서 올라오는 설정 창: 화면 언어, 뜻 언어, 효과음
-export default function SettingsSheet({ settings, onChange, onClose }: Props) {
+export default function SettingsSheet({ settings, onChange, onClose, accountSlot }: Props) {
   const ui = settings.ui;
   return (
     <div className="backdrop" onClick={onClose}>
@@ -45,6 +47,8 @@ export default function SettingsSheet({ settings, onChange, onClose }: Props) {
           <button type="button" className={settings.sound ? 'on' : ''} onClick={() => onChange({ sound: true })}>🔊 ON</button>
           <button type="button" className={!settings.sound ? 'on' : ''} onClick={() => onChange({ sound: false })}>🔇 OFF</button>
         </div>
+
+        {accountSlot}
 
         <button type="button" className="cta dark" onClick={onClose}>{t(ui, 'close')}</button>
       </div>

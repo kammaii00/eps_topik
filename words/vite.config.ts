@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// 상대 경로(./)로 빌드해서 어느 주소에 올려도 동작하게 한다
+// 도메인 맨 위(/)에서 서비스한다 (/privacy 같은 하위 주소에서도 파일 경로가 맞도록)
 export default defineConfig({
-  base: './',
+  base: '/',
   plugins: [react()],
   server: { host: true },
 });

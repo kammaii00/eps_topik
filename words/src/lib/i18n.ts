@@ -1,10 +1,12 @@
 // 화면 문구(크메르어·영어·한국어). 학습 단어 자체는 항상 한국어로 보여 준다.
 // ※ 크메르어 문구는 원어민 검수 전이다.
 
+import { ACCOUNT_TEXT } from './i18n-account';
+
 export type UiLang = 'km' | 'en' | 'ko';
 export type MeanLang = 'km' | 'en';
 
-const S = {
+const BASE = {
   appSub: { km: 'រៀនពាក្យ EPS-TOPIK ៥ នាទីក្នុងមួយថ្ងៃ', en: 'EPS-TOPIK words, 5 minutes a day', ko: '하루 5분 EPS-TOPIK 단어' },
   streak: { km: 'ថ្ងៃជាប់គ្នា', en: 'day streak', ko: '일 연속' },
   learned: { km: 'ពាក្យបានរៀន', en: 'words learned', ko: '외운 단어' },
@@ -48,11 +50,18 @@ const S = {
   },
 } as const;
 
+const S = { ...BASE, ...ACCOUNT_TEXT };
+
 export type TextKey = keyof typeof S;
 
 // 화면 언어에 맞는 문구를 돌려준다
 export function t(lang: UiLang, key: TextKey): string {
   return S[key][lang];
+}
+
+// 선택지처럼 km/en/ko 칸을 가진 항목에서 화면 언어 글자를 고른다
+export function pick(item: { km: string; en: string; ko: string }, lang: UiLang): string {
+  return item[lang];
 }
 
 // 단어나 주제의 뜻을 설정한 뜻 언어로 고른다

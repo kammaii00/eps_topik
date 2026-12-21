@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { CSSProperties } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { Bar, Ring } from '../components/ui';
 import type { Topic } from '../data/topics';
 import { THEMES, topicsOfTheme } from '../data/topics';
@@ -15,6 +15,8 @@ interface Props {
   onTopic: (id: string) => void;
   onReview: () => void;
   onSettings: (patch: Partial<Settings>) => void;
+  banner?: ReactNode; // 로그인 권유 같은 알림 카드
+  accountSlot?: ReactNode; // 설정 창 안 계정 칸
 }
 
 const GOAL_MS = 5 * 60 * 1000; // 하루 목표 5분
@@ -39,7 +41,7 @@ function TopicTile({ tp, index, progress, mean, onTap }: { tp: Topic; index: num
 }
 
 // 첫 화면: 연속 학습일·외운 단어·오늘 목표, 복습 카드, 대주제별 주제 목록
-export default function HomeScreen({ progress, onTopic, onReview, onSettings }: Props) {
+export default function HomeScreen({ progress, onTopic, onReview, onSettings, banner, accountSlot }: Props) {
   const [showSet, setShowSet] = useState(false);
   const { ui, mean } = progress.settings;
   const learned = WORDS.filter((w) => progress.words[w.id]).length;
@@ -78,6 +80,8 @@ export default function HomeScreen({ progress, onTopic, onReview, onSettings }: 
         </div>
       </section>
 
+      {banner}
+
       {due > 0 && (
         <button type="button" className="review-card" onClick={onReview}>
           <span className="review-emoji">🔁</span>
@@ -107,7 +111,7 @@ export default function HomeScreen({ progress, onTopic, onReview, onSettings }: 
       })}
 
       <p className="foot-note">{t(ui, 'notOfficial')}</p>
-      {showSet && <SettingsSheet settings={progress.settings} onChange={onSettings} onClose={() => setShowSet(false)} />}
+      {showSet && <SettingsSheet settings={progress.settings} onChange={onSettings} onClose={() => setShowSet(false)} accountSlot={accountSlot} />}
     </div>
   );
 }

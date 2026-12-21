@@ -7,7 +7,7 @@
 
 ## 🛠 2. 기술 스택
 * **Frontend:** React 18 + TypeScript + Vite (`words/` 단어앱, `web/` 모의고사 — 별도 앱)
-* **Backend:** Firebase 예정 (Firestore, Auth[구글·텔레그램], Cloud Functions 서버 채점, Hosting) — 아직 연결 전
+* **Backend:** Firebase(angkorea) — Hosting(angkorean.com), Auth(텔레그램 봇 로그인 → 커스텀 토큰), Firestore(users·reports·tg_logins), Cloud Functions(`functions/`, asia-southeast1), Analytics(GA4 G-6BY5E8P3LV), Storage(단어 오디오)
 * **콘텐츠 도구:** Python 3 (`pipeline/`: HWP·PDF 추출, OCR, SVG 그림 생성, 세트 검사)
 * **음성:** 시제품은 기기 내장 TTS(Web Speech API), 운영은 Google Cloud TTS로 만든 MP3 예정
 
@@ -34,6 +34,8 @@
 ```
 📦 eps_topic
  ┣ 📂 공개문제/ 표준교제/       # HRD Korea 원본 자료 (git 제외, 서비스에 직접 넣지 않음)
+ ┣ 📂 functions/               # Cloud Functions (TypeScript): login.ts(텔레그램 로그인), webhook.ts(봇: 로그인 확인·전화번호·/delete), reports.ts(신고 알림), telegram.ts, messages.ts(봇 문구)
+ ┣ 📜 firestore.rules          # users(본인 읽기·설문/진도만 수정), reports(검사 후 생성), 나머지 금지
  ┣ 📂 docs/                    # APP_SUMMARY.md, PLAN.md(결정·단계), EXAM_SPEC.md(40칸 설계도·화면·데이터 형식)
  ┣ 📂 content/                 # 우리가 만든 콘텐츠 (서비스에 들어가는 것)
  ┃ ┣ 📜 blueprint.json         # 40칸 출제 설계도
@@ -48,10 +50,10 @@
  ┃ ┗ 📂 src/
  ┃   ┣ 📜 App.tsx              # 화면 전환(홈→주제→레슨→완료), 레슨 생성
  ┃   ┣ 📂 data/                # topics.ts(주제·색), words.ts(단어 원자료)
- ┃   ┣ 📂 lib/                 # srs(간격 반복), lesson(단계 구성), storage, speech, sfx, i18n, random
- ┃   ┣ 📂 state/               # useProgress: 진도 읽기·저장
+ ┃   ┣ 📂 lib/                 # srs, lesson, storage, speech, sfx, i18n(+i18n-account), random, cloud(Firebase 지연 로딩·track), firebase(설정·로그인·DB·함수)
+ ┃   ┣ 📂 state/               # useProgress(진도), useAccount(로그인·설문), useCloudSync(진도 서버 동기화), prompts(권유 시점·홈 카드)
  ┃   ┣ 📂 games/               # IntroCard, ChoiceGame(3종), MatchPairs, SpellTiles
- ┃   ┣ 📂 screens/             # Home, Topic, Lesson, Done, SettingsSheet
+ ┃   ┣ 📂 screens/             # Home, Topic, Lesson, Done, SettingsSheet, Overlays(로그인·설문·신고 창), LoginSheet, SurveySheet, ReportSheet, PrivacyPage(/privacy)
  ┃   ┣ 📂 components/          # ui.tsx: 물방울 이모지, 스피커, 링·막대 진행, 숙련도 점
  ┃   ┗ 📂 styles/              # base(색·공통), home(홈·주제·완료), game(레슨)
  ┗ 📂 web/                     # 모의고사 웹앱
@@ -91,6 +93,19 @@
 * 시험 상태는 `useReducer`(state/examState.ts)로 관리, 1초마다 tick, 진행 상황은 localStorage에 저장
 * 제출 후 `answers.json`을 받아 브라우저에서 채점(시제품). 운영에서는 Cloud Functions가 채점하고 정답은 브라우저로 보내지 않는다
 
+## 👤 단어앱 계정·측정 (2026-12-18)
+* **텔레그램 로그인(봇 방식):** 앱이 `tgLoginStart`로 1회용 코드를 받아 `t.me/<봇>?start=login_<코드>` 링크를 연다 → 봇 웹훅(`tgWebhook`)이 코드에 사용자(uid `tg:<텔레그램id>`)를 적는다 → 앱이 2.5초마다 `tgLoginCheck`로 확인해 커스텀 토큰으로 로그인. 앱 안 브라우저(틱톡 등)의 팝업 차단을 피하려고 로그인 위젯 대신 이 방식을 씀. 봇 메시지의 `?login=<코드>` 링크로도 마무리 가능(15분 유효).
+* **전화번호:** 로그인 직후 봇이 '연락처 보내기' 버튼을 보냄. 본인 번호만 `users/{uid}.phone` 에 저장. 설정 창의 링크(`?start=phone`)로 나중에 공유 가능.
+* **로그인 권유 시점:** 첫 레슨은 로그인 없이. 레슨을 끝낼 때마다 권유하되 '나중에'를 누르면 그날은 안 물음(`state/prompts.tsx`). 홈에 권유 카드.
+* **가입 설문 3문항:** 로그인 후 시험 예정 시기·공부 상태·하루 공부 시간 → `users/{uid}.survey` (값은 코드: lt1m/1-3m/…, `lib/i18n-account.ts`).
+* **진도 동기화:** 로그인 직후 서버(`users/{uid}.progress`, JSON 문자열)와 비교해 더 많이 배운 쪽을 씀. 이후 진도가 바뀌면 4초 뒤 업로드(`state/useCloudSync.ts`).
+* **오류 신고:** 레슨 상단·주제 화면의 🚩 → `reports` 문서 → `onReport` 함수가 관리자 텔레그램(ADMIN_CHAT_ID)으로 알림.
+* **개인정보:** 로그인 창에 수집 항목 한 줄, 전체는 `/privacy` (크메르어·영어·한국어). 봇에 `/delete` → `/deleteconfirm` 으로 계정·데이터 삭제.
+* **사용 기록(GA4 이벤트):** topic_open, lesson_start, lesson_complete(정답률·초·단어 수), review_start, login_prompt(where), login_start, login_open_telegram, login, survey_complete/skip, report_sent, phone_link_click, language_change, logout.
+* **Firebase 로딩:** `lib/cloud.ts`가 첫 화면 뒤 따로 불러온다(별도 청크 ~70KB gzip). 실패해도 학습은 그대로 동작.
+* **휴대폰 뒤로가기:** 홈을 떠날 때 기록을 하나 쌓아 뒤로가기가 앱 안에서 한 단계 위로 이동(레슨→주제→홈).
+* **봇 관리:** 배포 후 `tgSetup` 주소를 한 번 열어 웹훅 등록. 봇에 `/id` → 대화 id 확인 → `functions/.env` 의 ADMIN_CHAT_ID.
+
 ## 🔤 단어앱 (words/) 확장 — 2026-11-20
 * **데이터:** 교재 1~60과 전체 2,202단어 (`pipeline/vocab/build_words.py` → `words/src/data/words.json`, `topics.json`). 이모지 없는 단어(1,530개)는 뜻 카드로 학습.
 * **레슨:** 4단어씩. 남은 새 단어가 4개 미만이면 약한 복습 단어로 채움 (`lib/srs.ts`).
@@ -99,6 +114,7 @@
 * **호스팅:** Firebase Hosting(angkorea) — `firebase.json` public = `words/dist`. 배포 `firebase deploy --only hosting,storage`.
 
 ## 📝 7. 최근 주요 업데이트 내역
+* [2026-12-18]: 단어앱에 텔레그램 봇 로그인·전화번호 공유·가입 설문·진도 동기화·오류 신고(텔레그램 알림)·개인정보 처리방침·GA4 이벤트 추가, Cloud Functions(`functions/`)·Firestore 규칙 신설, 휴대폰 뒤로가기·주제 화면 뒤로가기 단추 개선
 * [2026-11-20]: 단어앱 전체 2,202단어·뜻 카드, TTS 오디오 생성·검수 도구, Firebase 호스팅 설정 추가
 * [2026-11-20]: 유인 도구를 단어앱으로 전환 — `words/` 신설(주제 13개·단어 160여 개, 게임 6종, 간격 반복, 연속 학습일·5분 목표)
 * [2026-10-15]: 0~1단계 완료 — 자료 추출(공개문제·교재 60과·어휘 2,200여 개), 40칸 설계도, 제1회 세트(S001) 40문항·그림 44개, 블라인드 검수 반영, CBT 시험 화면 시제품(PC·휴대폰)
