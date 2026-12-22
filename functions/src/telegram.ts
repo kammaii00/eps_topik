@@ -4,7 +4,7 @@ import { defineSecret, defineString } from 'firebase-functions/params';
 
 export const BOT_TOKEN = defineSecret('TELEGRAM_BOT_TOKEN');
 export const ADMIN_CHAT_ID = defineString('ADMIN_CHAT_ID', { default: '' });
-export const SITE_URL = defineString('SITE_URL', { default: 'https://angkorean.com' });
+export const SITE_URL = defineString('SITE_URL', { default: 'https://angkorea.com' });
 
 let cachedUsername = '';
 

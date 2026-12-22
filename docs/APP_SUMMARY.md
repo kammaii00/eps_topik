@@ -7,7 +7,7 @@
 
 ## 🛠 2. 기술 스택
 * **Frontend:** React 18 + TypeScript + Vite (`words/` 단어앱, `web/` 모의고사 — 별도 앱)
-* **Backend:** Firebase(angkorea) — Hosting(angkorean.com), Auth(텔레그램 봇 로그인 → 커스텀 토큰), Firestore(users·reports·tg_logins), Cloud Functions(`functions/`, asia-southeast1), Analytics(GA4 G-6BY5E8P3LV), Storage(단어 오디오)
+* **Backend:** Firebase(angkorea) — Hosting(angkorea.com), Auth(텔레그램 봇 로그인 → 커스텀 토큰), Firestore(users·reports·tg_logins), Cloud Functions(`functions/`, asia-southeast1), Analytics(GA4 G-6BY5E8P3LV), Storage(단어 오디오)
 * **콘텐츠 도구:** Python 3 (`pipeline/`: HWP·PDF 추출, OCR, SVG 그림 생성, 세트 검사)
 * **음성:** 시제품은 기기 내장 TTS(Web Speech API), 운영은 Google Cloud TTS로 만든 MP3 예정
 
