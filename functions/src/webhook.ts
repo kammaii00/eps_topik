@@ -1,11 +1,13 @@
-// 텔레그램 봇 웹훅: 로그인 확인, 전화번호 받기, 관리 명령(/id, /delete).
-// 처음 배포한 뒤 tgSetup 주소를 브라우저로 한 번 열면 텔레그램에 이 웹훅이 등록된다.
 import './options.js';
+// 텔레그램 봇 웹훅: 로그인 확인, 전화번호 받기, 설문 답 받기, 관리 명령(/id, /report, /stop, /delete).
+// 배포한 뒤 tgSetup 주소를 브라우저로 한 번 열면 텔레그램에 이 웹훅이 등록된다 (받는 업데이트 종류가 바뀌면 다시 열기).
 import { getAuth } from 'firebase-admin/auth';
 import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 import { onRequest } from 'firebase-functions/v2/https';
 import { confirmLogin } from './login.js';
 import { MSG } from './messages.js';
+import { exportReport } from './survey-export.js';
+import { onCallback, onFreeAnswer, saveFollowup, textOf } from './survey-flow.js';
 import { BOT_TOKEN, SITE_URL, botUsername, send, tg, uidOf, webhookSecret } from './telegram.js';
 
 const REGION = 'asia-southeast1';
@@ -43,24 +45,41 @@ async function onStart(msg: any, arg: string): Promise<void> {
   if (arg.startsWith('login_')) {
     const code = arg.slice(6);
     const uid = await upsertUser(msg.from, chat);
-    if (!(await confirmLogin(code, uid))) return send(chat, MSG.loginExpired);
+    if (!(await confirmLogin(code, uid))) {
+      await send(chat, MSG.loginExpired);
+      return;
+    }
     await send(chat, MSG.loginOk, appButton(MSG.backToApp, `${SITE_URL.value()}/?login=${code}`));
     const has = (await users().doc(uid).get()).get('phone');
     if (!has) await send(chat, MSG.askPhone, phoneKeyboard());
     return;
   }
-  if (arg === 'phone') return send(chat, MSG.askPhone, phoneKeyboard());
+  if (arg === 'phone') {
+    await send(chat, MSG.askPhone, phoneKeyboard());
+    return;
+  }
   await send(chat, MSG.welcome, appButton(MSG.openApp, SITE_URL.value()));
 }
 
 // 연락처 메시지 처리: 본인 번호만 저장한다
 async function onContact(msg: any): Promise<void> {
   const c = msg.contact;
-  if (c.user_id !== msg.from.id) return send(msg.chat.id, MSG.phoneNotYours, phoneKeyboard());
+  if (c.user_id !== msg.from.id) {
+    await send(msg.chat.id, MSG.phoneNotYours, phoneKeyboard());
+    return;
+  }
   await upsertUser(msg.from, msg.chat.id);
   const phone = String(c.phone_number).replace(/[^\d+]/g, '');
   await users().doc(uidOf(msg.from.id)).set({ phone, phoneSharedAt: FieldValue.serverTimestamp() }, { merge: true });
   await send(msg.chat.id, MSG.phoneThanks, { reply_markup: { remove_keyboard: true } });
+}
+
+// 설문 그만 받기 (/stop)
+async function onStop(msg: any): Promise<void> {
+  const uid = uidOf(msg.from.id);
+  const snap = await users().doc(uid).get();
+  if (snap.exists) await saveFollowup(uid, { stopped: true, awaitText: null });
+  await send(msg.chat.id, textOf(snap.data() ?? {}).stopped);
 }
 
 // 계정과 데이터를 지운다 (/deleteconfirm)
@@ -76,10 +95,19 @@ async function handle(msg: any): Promise<void> {
   if (!msg?.from || msg.chat?.type !== 'private') return;
   if (msg.contact) return onContact(msg);
   const text: string = msg.text ?? '';
+  if (!text.startsWith('/') && (await onFreeAnswer(msg))) return; // 설문이 기다리던 글·음성 답
   const [cmd, arg = ''] = text.trim().split(/\s+/, 2);
   if (cmd === '/start') return onStart(msg, arg);
-  if (cmd === '/id') return send(msg.chat.id, `chat id: <code>${msg.chat.id}</code>`);
-  if (cmd === '/delete') return send(msg.chat.id, MSG.deleteAsk);
+  if (cmd === '/id') {
+    await send(msg.chat.id, `chat id: <code>${msg.chat.id}</code>`);
+    return;
+  }
+  if (cmd === '/report' && (await exportReport(msg.chat.id))) return;
+  if (cmd === '/stop') return onStop(msg);
+  if (cmd === '/delete') {
+    await send(msg.chat.id, MSG.deleteAsk);
+    return;
+  }
   if (cmd === '/deleteconfirm') return deleteAccount(msg);
   await send(msg.chat.id, MSG.welcome, appButton(MSG.openApp, SITE_URL.value()));
 }
@@ -91,7 +119,8 @@ export const tgWebhook = onRequest({ secrets: [BOT_TOKEN], invoker: 'public' }, 
     return;
   }
   try {
-    await handle(req.body?.message);
+    if (req.body?.callback_query) await onCallback(req.body.callback_query);
+    else await handle(req.body?.message);
   } catch (e) {
     console.error('웹훅 처리 실패', e);
   }
@@ -101,10 +130,11 @@ export const tgWebhook = onRequest({ secrets: [BOT_TOKEN], invoker: 'public' }, 
 // 웹훅 등록·명령 목록 설정 (배포 후 한 번 열기)
 export const tgSetup = onRequest({ secrets: [BOT_TOKEN], invoker: 'public' }, async (_req, res) => {
   const url = `https://${REGION}-${process.env.GCLOUD_PROJECT}.cloudfunctions.net/tgWebhook`;
-  await tg('setWebhook', { url, secret_token: webhookSecret(), allowed_updates: ['message'] });
+  await tg('setWebhook', { url, secret_token: webhookSecret(), allowed_updates: ['message', 'callback_query'] });
   await tg('setMyCommands', {
     commands: [
       { command: 'start', description: 'Start / ចាប់ផ្ដើម' },
+      { command: 'stop', description: 'Stop survey questions / ឈប់ទទួលសំណួរ' },
       { command: 'delete', description: 'Delete my account / លុបគណនី' },
     ],
   });

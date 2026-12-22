@@ -7,10 +7,10 @@ type Doc = { title: string; updated: string; sections: [string, string][] };
 const DOCS: Record<UiLang, Doc> = {
   km: {
     title: 'គោលការណ៍ឯកជនភាព',
-    updated: 'ធ្វើបច្ចុប្បន្នភាព៖ ១៨ ធ្នូ ២០២៦',
+    updated: 'ធ្វើបច្ចុប្បន្នភាព៖ ២២ ធ្នូ ២០២៦',
     sections: [
       ['អ្នកណាជាអ្នកប្រើប្រាស់ទិន្នន័យ', 'Angkorean (angkorean.com) ជាសេវារៀនពាក្យ EPS-TOPIK ឥតគិតថ្លៃ។ មិនមែនជាសេវាផ្លូវការរបស់ HRD Korea ឬ EPS-TOPIK ទេ។'],
-      ['ទិន្នន័យដែលយើងរក្សាទុក', '• ឈ្មោះ ឈ្មោះអ្នកប្រើ និងលេខសម្គាល់ Telegram (ពេលអ្នកចូលគណនី)\n• លេខទូរស័ព្ទ (តែពេលអ្នកចុចចែករំលែកប៉ុណ្ណោះ)\n• ចម្លើយស្ទង់មតិ ៣\n• ការរៀន (ពាក្យដែលបានរៀន ពេលវេលារៀន)\n• របាយការណ៍កំហុសដែលអ្នកផ្ញើ\n• ស្ថិតិប្រើប្រាស់ទូទៅ (Google Analytics)'],
+      ['ទិន្នន័យដែលយើងរក្សាទុក', '• ឈ្មោះ ឈ្មោះអ្នកប្រើ និងលេខសម្គាល់ Telegram (ពេលអ្នកចូលគណនី)\n• លេខទូរស័ព្ទ (តែពេលអ្នកចុចចែករំលែកប៉ុណ្ណោះ)\n• ចម្លើយស្ទង់មតិ (រួមទាំងសារជាសំឡេងដែលអ្នកផ្ញើទៅ bot)\n• ការរៀន (ពាក្យដែលបានរៀន ពេលវេលារៀន)\n• របាយការណ៍កំហុសដែលអ្នកផ្ញើ\n• ស្ថិតិប្រើប្រាស់ទូទៅ (Google Analytics)'],
       ['គោលបំណង', 'រក្សាទុកការរៀនរបស់អ្នក កែលម្អមេរៀន និងផ្ញើព័ត៌មាន ឬការរំលឹករៀនតាម Telegram។ យើងមិនលក់ទិន្នន័យរបស់អ្នកទេ។'],
       ['កន្លែងរក្សាទុក', 'ទិន្នន័យត្រូវបានរក្សាទុកនៅលើ Google Firebase (ម៉ាស៊ីនមេនៅសិង្ហបុរី និងប្រទេសផ្សេងទៀត)។'],
       ['លុបទិន្នន័យ', 'ផ្ញើ /delete ទៅកាន់ bot Telegram របស់យើង ដើម្បីលុបគណនី និងទិន្នន័យទាំងអស់។'],
@@ -18,10 +18,10 @@ const DOCS: Record<UiLang, Doc> = {
   },
   en: {
     title: 'Privacy Policy',
-    updated: 'Updated: 18 Dec 2026',
+    updated: 'Updated: 22 Dec 2026',
     sections: [
       ['Who we are', 'Angkorean (angkorean.com) is a free EPS-TOPIK vocabulary service. It is not an official service of HRD Korea or EPS-TOPIK.'],
-      ['What we store', '• Your Telegram name, username and ID (when you log in)\n• Your phone number (only if you tap "Share phone")\n• Your answers to 3 survey questions\n• Your learning progress (words learned, study time)\n• Problem reports you send\n• General usage statistics (Google Analytics)'],
+      ['What we store', '• Your Telegram name, username and ID (when you log in)\n• Your phone number (only if you tap "Share phone")\n• Your survey answers (including voice messages you send to our bot)\n• Your learning progress (words learned, study time)\n• Problem reports you send\n• General usage statistics (Google Analytics)'],
       ['Why', 'To save your progress, improve the lessons, and send you news or study reminders on Telegram. We do not sell your data.'],
       ['Where', 'Data is stored on Google Firebase (servers in Singapore and other countries).'],
       ['Delete your data', 'Send /delete to our Telegram bot to delete your account and all your data.'],
@@ -29,10 +29,10 @@ const DOCS: Record<UiLang, Doc> = {
   },
   ko: {
     title: '개인정보 처리방침',
-    updated: '최종 수정: 2026년 12월 18일',
+    updated: '최종 수정: 2026년 12월 22일',
     sections: [
       ['운영자', 'Angkorean(angkorean.com)은 무료 EPS-TOPIK 단어 학습 서비스입니다. HRD Korea 또는 EPS-TOPIK의 공식 서비스가 아닙니다.'],
-      ['저장하는 정보', '• 텔레그램 이름·사용자명·ID (로그인 시)\n• 전화번호 (직접 공유한 경우만)\n• 설문 3문항 답변\n• 학습 기록 (배운 단어, 학습 시간)\n• 보낸 오류 신고\n• 일반 이용 통계 (Google Analytics)'],
+      ['저장하는 정보', '• 텔레그램 이름·사용자명·ID (로그인 시)\n• 전화번호 (직접 공유한 경우만)\n• 설문 답변 (봇에 보낸 음성 메시지 포함)\n• 학습 기록 (배운 단어, 학습 시간)\n• 보낸 오류 신고\n• 일반 이용 통계 (Google Analytics)'],
       ['이용 목적', '학습 진도 저장, 학습 내용 개선, 텔레그램으로 소식·학습 알림 발송. 개인정보를 판매하지 않습니다.'],
       ['보관 장소', 'Google Firebase (싱가포르 및 기타 국가의 서버)'],
       ['삭제 요청', '텔레그램 봇에 /delete 를 보내면 계정과 모든 데이터가 삭제됩니다.'],

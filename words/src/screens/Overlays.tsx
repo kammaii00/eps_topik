@@ -53,7 +53,7 @@ export default function Overlays({ ui, account, loginFrom, setLoginFrom, report,
         <SurveySheet
           ui={ui}
           onSave={async (s) => {
-            await account.saveSurvey(s);
+            await account.saveSurvey(s, ui);
             setToast(`🙏 ${t(ui, 'thanks')}`);
           }}
           onSkip={() => {

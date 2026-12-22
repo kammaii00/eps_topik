@@ -1,4 +1,5 @@
-// 가입 설문 3문항 (시험 예정 시기, 공부 상태, 하루 공부 시간). 탭 한 번씩으로 끝난다.
+// 가입 설문 4문항 (지원 분야, 응시 시기, 공부 상태, 가장 걱정되는 것). 탭 한 번씩으로 끝난다.
+// 가장 걱정되는 것에 맞춰 다음 날부터 텔레그램 봇이 이어서 묻는다 (functions/src/survey-*.ts).
 import { useState } from 'react';
 import { track } from '../lib/cloud';
 import type { TextKey, UiLang } from '../lib/i18n';
@@ -12,25 +13,32 @@ interface Props {
   onSkip: () => void;
 }
 
-const QUESTIONS: { key: keyof Survey; label: TextKey }[] = [
+type Key = 'sector' | 'examWhen' | 'status' | 'concern';
+
+const QUESTIONS: { key: Key; label: TextKey }[] = [
+  { key: 'sector', label: 'qSector' },
   { key: 'examWhen', label: 'qExam' },
   { key: 'status', label: 'qStatus' },
-  { key: 'daily', label: 'qDaily' },
+  { key: 'concern', label: 'qConcern' },
 ];
 
 export default function SurveySheet({ ui, onSave, onSkip }: Props) {
   const [ans, setAns] = useState<Partial<Survey>>({});
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState(false);
-  const done = QUESTIONS.every((q) => ans[q.key]);
+  const otherText = (ans.concernText ?? '').trim();
+  const done = QUESTIONS.every((q) => ans[q.key]) && (ans.concern !== 'other' || otherText.length >= 2);
 
-  // 모두 답했으면 저장한다
+  // 모두 답했으면 저장한다 ('기타'가 아니면 직접 쓴 글은 지운다)
   const submit = async () => {
     if (!done || busy) return;
     setBusy(true);
     setErr(false);
+    const s = { ...ans } as Survey;
+    if (s.concern === 'other') s.concernText = otherText.slice(0, 200);
+    else delete s.concernText;
     try {
-      await onSave(ans as Survey);
+      await onSave(s);
     } catch {
       setErr(true);
       setBusy(false);
@@ -58,6 +66,16 @@ export default function SurveySheet({ ui, onSave, onSkip }: Props) {
                 </button>
               ))}
             </div>
+            {q.key === 'concern' && ans.concern === 'other' && (
+              <input
+                className="report-note survey-other"
+                maxLength={200}
+                placeholder={t(ui, 'concernOtherPh')}
+                value={ans.concernText ?? ''}
+                onChange={(e) => setAns({ ...ans, concernText: e.target.value })}
+                autoFocus
+              />
+            )}
           </fieldset>
         ))}
         {err && <p className="login-err">{t(ui, 'sendFail')}</p>}

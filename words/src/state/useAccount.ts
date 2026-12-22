@@ -3,9 +3,11 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { cloud, track } from '../lib/cloud';
 
 export interface Survey {
+  sector: string;
   examWhen: string;
   status: string;
-  daily: string;
+  concern: string;
+  concernText?: string; // concern 이 'other' 일 때 직접 쓴 글
 }
 
 export interface Account {
@@ -116,11 +118,12 @@ export function useAccount() {
 
   // 설문을 저장한다
   const saveSurvey = useCallback(
-    async (s: Survey) => {
+    async (s: Survey, ui: string) => {
       if (!acc.uid) return;
-      await (await cloud()).patchUser(acc.uid, { survey: s }, 'surveyAt');
+      // ui: 봇이 다음 날부터 설문을 보낼 때 쓸 언어
+      await (await cloud()).patchUser(acc.uid, { survey: s, ui }, 'surveyAt');
       setAcc((a) => ({ ...a, survey: s }));
-      track('survey_complete', { exam_when: s.examWhen, study_status: s.status, daily_time: s.daily });
+      track('survey_complete', { sector: s.sector, exam_when: s.examWhen, study_status: s.status, concern: s.concern });
     },
     [acc.uid],
   );

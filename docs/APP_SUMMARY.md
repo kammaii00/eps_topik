@@ -34,7 +34,7 @@
 ```
 📦 eps_topic
  ┣ 📂 공개문제/ 표준교제/       # HRD Korea 원본 자료 (git 제외, 서비스에 직접 넣지 않음)
- ┣ 📂 functions/               # Cloud Functions (TypeScript): login.ts(텔레그램 로그인), webhook.ts(봇: 로그인 확인·전화번호·/delete), reports.ts(신고 알림), telegram.ts, messages.ts(봇 문구)
+ ┣ 📂 functions/               # Cloud Functions (TypeScript): login.ts(텔레그램 로그인), webhook.ts(봇 명령·답 분기), reports.ts(신고 알림), survey-defs/flow/schedule/export.ts(봇 후속 설문), survey-km/en/ko.ts(설문 문구), telegram.ts, messages.ts
  ┣ 📜 firestore.rules          # users(본인 읽기·설문/진도만 수정), reports(검사 후 생성), 나머지 금지
  ┣ 📂 docs/                    # APP_SUMMARY.md, PLAN.md(결정·단계), EXAM_SPEC.md(40칸 설계도·화면·데이터 형식)
  ┣ 📂 content/                 # 우리가 만든 콘텐츠 (서비스에 들어가는 것)
@@ -97,7 +97,8 @@
 * **텔레그램 로그인(봇 방식):** 앱이 `tgLoginStart`로 1회용 코드를 받아 `t.me/<봇>?start=login_<코드>` 링크를 연다 → 봇 웹훅(`tgWebhook`)이 코드에 사용자(uid `tg:<텔레그램id>`)를 적는다 → 앱이 2.5초마다 `tgLoginCheck`로 확인해 커스텀 토큰으로 로그인. 앱 안 브라우저(틱톡 등)의 팝업 차단을 피하려고 로그인 위젯 대신 이 방식을 씀. 봇 메시지의 `?login=<코드>` 링크로도 마무리 가능(15분 유효).
 * **전화번호:** 로그인 직후 봇이 '연락처 보내기' 버튼을 보냄. 본인 번호만 `users/{uid}.phone` 에 저장. 설정 창의 링크(`?start=phone`)로 나중에 공유 가능.
 * **로그인 권유 시점:** 첫 레슨은 로그인 없이. 레슨을 끝낼 때마다 권유하되 '나중에'를 누르면 그날은 안 물음(`state/prompts.tsx`). 홈에 권유 카드.
-* **가입 설문 3문항:** 로그인 후 시험 예정 시기·공부 상태·하루 공부 시간 → `users/{uid}.survey` (값은 코드: lt1m/1-3m/…, `lib/i18n-account.ts`).
+* **가입 설문 4문항(앱):** 지원 분야·정기 시험 응시 시기·공부 상태·**가장 걱정되는 것**(+기타 직접 쓰기) → `users/{uid}.survey`, 화면 언어 `users/{uid}.ui`. 코드 값은 `lib/i18n-account.ts` = `functions/src/survey-defs.ts`.
+* **봇 후속 설문:** `surveyDaily`가 매일 저녁 7시(캄보디아)에 설문일 기준 1일차 B(하루 공부 시간 → 걱정별 맞춤 질문 → 해 본 해결 방법(복수) → 지금까지 쓴 돈), 3일차 C(가장 힘들었던 순간, 음성·글), 7일차 D(인터뷰 의향·시간대)를 보냄. 답 없으면 다음 날 1번만 다시 묻기. 버튼 답은 callback_query, '기타'·이야기는 글·음성으로 받음. 상태·답은 `users/{uid}.followup`. 사용자는 `/stop`으로 중단. 관리자는 `/report`로 CSV를 받고, 3일차 이야기는 관리자 대화로 바로 전달됨. 문구는 `survey-km/en/ko.ts`(크메르어 검수 전), 질문 기준 문서는 프로젝트 문서 `EPS_설문_질문안.md`.
 * **진도 동기화:** 로그인 직후 서버(`users/{uid}.progress`, JSON 문자열)와 비교해 더 많이 배운 쪽을 씀. 이후 진도가 바뀌면 4초 뒤 업로드(`state/useCloudSync.ts`).
 * **오류 신고:** 레슨 상단·주제 화면의 🚩 → `reports` 문서 → `onReport` 함수가 관리자 텔레그램(ADMIN_CHAT_ID)으로 알림.
 * **개인정보:** 로그인 창에 수집 항목 한 줄, 전체는 `/privacy` (크메르어·영어·한국어). 봇에 `/delete` → `/deleteconfirm` 으로 계정·데이터 삭제.
@@ -114,6 +115,7 @@
 * **호스팅:** Firebase Hosting(angkorea) — `firebase.json` public = `words/dist`. 배포 `firebase deploy --only hosting,storage`.
 
 ## 📝 7. 최근 주요 업데이트 내역
+* [2026-12-22]: 가입 설문을 4문항(분야·응시 시기·공부 상태·가장 걱정되는 것)으로 바꾸고, 텔레그램 봇 후속 설문(1·3·7일차, `surveyDaily`)·`/stop`·`/report`(CSV) 추가
 * [2026-12-18]: 단어앱에 텔레그램 봇 로그인·전화번호 공유·가입 설문·진도 동기화·오류 신고(텔레그램 알림)·개인정보 처리방침·GA4 이벤트 추가, Cloud Functions(`functions/`)·Firestore 규칙 신설, 휴대폰 뒤로가기·주제 화면 뒤로가기 단추 개선
 * [2026-11-20]: 단어앱 전체 2,202단어·뜻 카드, TTS 오디오 생성·검수 도구, Firebase 호스팅 설정 추가
 * [2026-11-20]: 유인 도구를 단어앱으로 전환 — `words/` 신설(주제 13개·단어 160여 개, 게임 6종, 간격 반복, 연속 학습일·5분 목표)

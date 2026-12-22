@@ -36,13 +36,47 @@ export function uidOf(telegramId: number | string): string {
   return `tg:${telegramId}`;
 }
 
-// 메시지를 보낸다 (실패해도 함수 전체는 멈추지 않게 오류를 기록만 한다)
-export async function send(chatId: number | string, text: string, extra: Record<string, unknown> = {}): Promise<void> {
+// 메시지를 보낸다 (실패해도 함수 전체는 멈추지 않게 오류를 기록만 한다). 보낸 메시지 id 를 돌려준다
+export async function send(chatId: number | string, text: string, extra: Record<string, unknown> = {}): Promise<number | null> {
   try {
-    await tg('sendMessage', { chat_id: chatId, text, parse_mode: 'HTML', disable_web_page_preview: true, ...extra });
+    const m = await tg<{ message_id: number }>('sendMessage', { chat_id: chatId, text, parse_mode: 'HTML', disable_web_page_preview: true, ...extra });
+    return m.message_id;
   } catch (e) {
     console.error('sendMessage 실패', e);
+    return null;
   }
+}
+
+// 이미 보낸 메시지의 글과 버튼을 바꾼다 (실패해도 무시)
+export async function edit(chatId: number | string, messageId: number, text: string, keyboard?: unknown[][]): Promise<void> {
+  try {
+    await tg('editMessageText', {
+      chat_id: chatId,
+      message_id: messageId,
+      text,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true,
+      reply_markup: { inline_keyboard: keyboard ?? [] },
+    });
+  } catch (e) {
+    console.error('editMessageText 실패', e);
+  }
+}
+
+// 버튼을 누른 뒤 텔레그램의 '로딩 중' 표시를 끈다
+export async function ack(callbackId: string): Promise<void> {
+  await tg('answerCallbackQuery', { callback_query_id: callbackId }).catch(() => {});
+}
+
+// 파일(CSV 등)을 보낸다
+export async function sendFile(chatId: number | string, name: string, content: string, caption = ''): Promise<void> {
+  const form = new FormData();
+  form.append('chat_id', String(chatId));
+  form.append('caption', caption);
+  form.append('document', new Blob([content], { type: 'text/csv' }), name);
+  const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN.value()}/sendDocument`, { method: 'POST', body: form });
+  const json: any = await res.json();
+  if (!json.ok) throw new Error(`telegram sendDocument: ${json.description ?? res.status}`);
 }
 
 // HTML 모드 메시지에 넣을 글자를 안전하게 바꾼다
