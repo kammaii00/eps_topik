@@ -23,7 +23,16 @@ export const ACCOUNT_TEXT = {
   },
   privacyLink: { km: 'គោលការណ៍ឯកជនភាព', en: 'Privacy policy', ko: '개인정보 처리방침' },
   surveyTitle: { km: 'សំណួរខ្លីៗ ៤', en: '4 quick questions', ko: '짧은 질문 4개' },
-  surveySub: { km: 'ជួយយើងរៀបចំមេរៀនឱ្យសមនឹងអ្នក', en: 'Help us make lessons that fit you', ko: '나에게 맞는 학습을 만드는 데 쓰여요' },
+  surveySub: {
+    km: 'យើងកំពុងបង្កើតឧបករណ៍រៀន EPS ឱ្យកាន់តែល្អ ហើយចម្លើយរបស់អ្នកនឹងសម្រេចថាយើងគួរបង្កើតអ្វីបន្ទាប់។ ក្នុងរយៈពេលមួយសប្ដាហ៍ខាងមុខ យើងនឹងផ្ញើសំណួរខ្លីៗ ៣ ដងតាម Telegram។',
+    en: "We're building better EPS study tools, and your answers decide what we build next. Over the next week, we'll send you 3 short questions on Telegram.",
+    ko: '더 좋은 EPS 공부 도구를 만들고 있어요. 여러분의 답으로 다음에 만들 기능이 정해져요. 내일부터 일주일 동안 텔레그램으로 짧은 질문을 3번 보낼게요.',
+  },
+  trustLine: {
+    km: '🛡️ យើងមិនមែនជាឈ្មួញកណ្ដាលទេ។ យើងមិនសន្យាផ្ដល់ការងារ ហើយមិនដែលសុំលុយពីអ្នកទេ។',
+    en: '🛡️ We are not a broker. We never promise jobs and never ask you for money.',
+    ko: '🛡️ 우리는 브로커가 아닙니다. 취업을 약속하지 않고, 돈을 요구하지 않습니다.',
+  },
   qSector: { km: 'តើអ្នកដាក់ពាក្យក្នុងវិស័យណា?', en: 'Which sector are you applying for?', ko: '어느 분야로 지원하나요?' },
   qExam: { km: 'តើអ្នកគ្រោងប្រឡង EPS-TOPIK ផ្លូវការនៅពេលណា?', en: 'When do you plan to take the regular EPS-TOPIK?', ko: '정기 EPS-TOPIK에 언제 응시할 계획인가요?' },
   qStatus: { km: 'តើអ្នករៀនដល់ណាហើយ?', en: 'Where are you in your studies?', ko: '지금 공부 상태는 어떤가요?' },

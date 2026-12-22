@@ -37,6 +37,9 @@ button.cta.tg { display: flex; align-items: center; justify-content: center; gap
 .privacy-link { display: inline-block; margin-top: 10px; font-size: 13px; }
 .text-btn { display: block; margin: 12px auto 0; padding: 10px 18px; color: #6b6890; font-weight: 700; }
 
+/* 신뢰 한 줄 (브로커 아님) */
+.trust-line { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; background: #eef8f1; color: #1f7a45; font-size: 13px; font-weight: 700; line-height: 1.5; }
+
 /* 설문 */
 .survey-sheet { max-height: 92dvh; overflow-y: auto; }
 .survey-q { border: 0; padding: 0; margin: 16px 0 0; }

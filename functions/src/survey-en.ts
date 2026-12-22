@@ -13,7 +13,7 @@ export const EN: SurveyText = {
     life: 'Work and life in Korea',
     other: 'Other',
   },
-  bIntro: 'Yesterday you said "<b>{concern}</b>" worries you most. Just 4 quick questions (30 seconds).',
+  bIntro: 'Yesterday you said "<b>{concern}</b>" worries you most. Your answers decide what we build next — just 4 quick questions (30 seconds).',
   stopHint: '(Send /stop to stop receiving questions)',
   daily: { q: 'How long do you study per day, including outside this app?', o: ['Under 15 min', '15–30 min', '30–60 min', 'Over 1 hour'] },
   b1: {

@@ -45,6 +45,7 @@ export default function LoginSheet({ ui, pending, where, onStart, onClose }: Pro
         <div className="login-emoji">{opened ? '📲' : '💾'}</div>
         <div className="sheet-title">{opened ? t(ui, 'waitTitle') : t(ui, 'loginTitle')}</div>
         <p className="login-sub">{opened ? t(ui, 'waitSub') : t(ui, 'loginSub')}</p>
+        {!opened && <p className="trust-line">{t(ui, 'trustLine')}</p>}
 
         {pending?.error && <p className="login-err">{t(ui, 'loginFail')}</p>}
 
