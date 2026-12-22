@@ -13,9 +13,14 @@ import { BOT_TOKEN, SITE_URL, botUsername, send, tg, uidOf, webhookSecret } from
 const REGION = 'asia-southeast1';
 const users = () => getFirestore().collection('users');
 
-// 전화번호 공유 버튼이 달린 키보드
+// 전화번호 공유 버튼 + '나중에' 버튼이 달린 키보드. 공유하거나 '나중에'를 누를 때까지 계속 보이게 한다
 const phoneKeyboard = () => ({
-  reply_markup: { keyboard: [[{ text: MSG.phoneButton, request_contact: true }]], resize_keyboard: true, one_time_keyboard: true },
+  reply_markup: {
+    keyboard: [[{ text: MSG.phoneButton, request_contact: true }], [{ text: MSG.laterButton }]],
+    resize_keyboard: true,
+    is_persistent: true,
+    one_time_keyboard: false,
+  },
 });
 
 // 앱으로 가는 버튼
@@ -95,6 +100,10 @@ async function handle(msg: any): Promise<void> {
   if (!msg?.from || msg.chat?.type !== 'private') return;
   if (msg.contact) return onContact(msg);
   const text: string = msg.text ?? '';
+  if (text === MSG.laterButton) {
+    await send(msg.chat.id, MSG.phoneLater, { reply_markup: { remove_keyboard: true } }); // 전화번호 공유 버튼 치우기
+    return;
+  }
   if (!text.startsWith('/') && (await onFreeAnswer(msg))) return; // 설문이 기다리던 글·음성 답
   const [cmd, arg = ''] = text.trim().split(/\s+/, 2);
   if (cmd === '/start') return onStart(msg, arg);

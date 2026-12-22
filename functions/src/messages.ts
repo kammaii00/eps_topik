@@ -4,8 +4,11 @@ export const MSG = {
   loginExpired: '⏰ តំណនេះផុតកំណត់ហើយ។ សូមចុច "ចូលតាម Telegram" ម្ដងទៀតនៅក្នុងកម្មវិធី។\n\n⏰ This login link has expired. Please tap "Log in with Telegram" in the app again.',
   backToApp: '↩️ ត្រឡប់ទៅកម្មវិធី / Back to the app',
   askPhone:
-    '📱 ចែករំលែកលេខទូរស័ព្ទ ដើម្បីទទួលព័ត៌មានថ្មីៗ និងការរំលឹករៀន (មិនបង្ខំ)។\n\n📱 Share your phone number to get study reminders and news (optional).',
+    '📱 ចែករំលែកលេខទូរស័ព្ទ ដើម្បីទទួលព័ត៌មានថ្មីៗ និងការរំលឹករៀន (មិនបង្ខំ)។\n👇 ចុចប៊ូតុង «📱 ចែករំលែកលេខទូរស័ព្ទ» ខាងក្រោម។ បើមិនឃើញប៊ូតុង សូមចុចរូប ⌨️ នៅខាងស្ដាំប្រអប់សរសេរសារ។' +
+    '\n\n📱 Share your phone number to get study reminders and news (optional).\n👇 Tap the "📱 Share phone" button below. If you can\'t see it, tap the ⌨️ icon next to the message box.',
   phoneButton: '📱 ចែករំលែកលេខទូរស័ព្ទ / Share phone',
+  laterButton: '⏭️ ពេលក្រោយ / Later',
+  phoneLater: 'យល់ហើយ 🙂 អ្នកអាចចែករំលែកពេលក្រោយ ពីការកំណត់ (Settings) ក្នុងកម្មវិធី។\n\nOK 🙂 You can share it later from Settings in the app.',
   phoneThanks: '🙏 អរគុណ! យើងបានទទួលលេខរបស់អ្នកហើយ។\n\n🙏 Thank you! We saved your number.',
   phoneNotYours: '⚠️ សូមចែករំលែកលេខរបស់អ្នកផ្ទាល់ ដោយចុចប៊ូតុងខាងក្រោម។\n\n⚠️ Please share your own number with the button below.',
   welcome:
