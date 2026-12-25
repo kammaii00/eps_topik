@@ -51,6 +51,9 @@ export interface SurveyText {
   dYes: string;
   dNo: string;
   reminder: string;
+  back: string; // 다음 질문에 붙는 '이전 질문' 버튼
+  fixLast: string; // 끝인사에 붙는 '마지막 답 고치기' 버튼
+  stale: string; // 예전 메시지의 버튼을 눌렀을 때
   stopped: string;
 }
 

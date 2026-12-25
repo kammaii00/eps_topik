@@ -63,6 +63,16 @@ export async function edit(chatId: number | string, messageId: number, text: str
   }
 }
 
+// 메시지의 글은 그대로 두고 버튼만 없앤다 (실패해도 무시)
+export async function clearButtons(chatId: number | string, messageId: number): Promise<void> {
+  await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: messageId, reply_markup: { inline_keyboard: [] } }).catch(() => {});
+}
+
+// 봇이 보낸 메시지를 지운다 (48시간이 지나면 지울 수 없음 — 실패해도 무시)
+export async function remove(chatId: number | string, messageId: number): Promise<void> {
+  await tg('deleteMessage', { chat_id: chatId, message_id: messageId }).catch(() => {});
+}
+
 // 버튼을 누른 뒤 텔레그램의 '로딩 중' 표시를 끈다
 export async function ack(callbackId: string): Promise<void> {
   await tg('answerCallbackQuery', { callback_query_id: callbackId }).catch(() => {});

@@ -63,5 +63,8 @@ export const EN: SurveyText = {
   dYes: "🙏 Thank you! We'll contact you on this Telegram.",
   dNo: 'Got it 🙂 Thank you! Keep studying a little every day.',
   reminder: '⏰ Asking once more:',
+  back: '◀ Previous question',
+  fixLast: '◀ Change my last answer',
+  stale: 'This question is already closed.',
   stopped: "✅ We won't send more questions. You can keep studying as usual.",
 };

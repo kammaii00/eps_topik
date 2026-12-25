@@ -1,14 +1,19 @@
 // 봇 설문 진행: 질문 보내기, 버튼 답·글/음성 답 받기, 다음 질문으로 넘기기.
-// 상태는 users/{uid}.followup 에 둔다 — cur(지금 기다리는 질문), awaitText(글·음성을 기다리는 칸), stage.{B,C,D}
+// 상태는 users/{uid}.followup 에 둔다 — cur(지금 기다리는 질문), awaitText(글·음성을 기다리는 칸), stage.{B,C,D},
+//   msgId(버튼이 살아 있는 단 하나의 메시지), mids(질문별로 답이 적힌 메시지)
+// msgId 가 아닌 예전 메시지의 버튼은 무시한다. 잘못 누른 답은 '◀ 이전 질문'(q:<돌아갈 질문>:_back)으로 고친다.
 import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 import { CODES, type ButtonConcern, type Lang, type StageId, type SurveyText } from './survey-defs.js';
 import { EN } from './survey-en.js';
 import { KM } from './survey-km.js';
 import { KO } from './survey-ko.js';
-import { ADMIN_CHAT_ID, ack, edit, esc, send, tg, uidOf } from './telegram.js';
+import { ADMIN_CHAT_ID, ack, clearButtons, edit, esc, remove, send, tg, uidOf } from './telegram.js';
 
 type QId = 'B0' | 'B1' | 'B2' | 'B3' | 'D' | 'D2';
 type User = Record<string, any>;
+
+// '◀ 이전 질문'을 누르면 돌아갈 질문
+const PREV: Partial<Record<QId, QId>> = { B1: 'B0', B2: 'B1', B3: 'B2', D2: 'D' };
 
 const TEXTS: Record<Lang, SurveyText> = { km: KM, en: EN, ko: KO };
 const users = () => getFirestore().collection('users');
@@ -52,26 +57,42 @@ function keyboard(qid: QId, labels: string[], codes: readonly string[], selected
   return rows;
 }
 
-// 버튼 질문 하나를 보낸다
-export async function ask(uid: string, u: User, qid: QId, prefix = ''): Promise<void> {
-  const t = textOf(u);
-  const concern = u.survey?.concern as string;
-  if (qid === 'B1' && concern === 'other') {
-    const text = t.b1OtherConcern.replace('{text}', esc(String(u.survey?.concernText ?? '')));
-    await send(u.chatId, prefix + text);
-    await saveFollowup(uid, { cur: 'B1', awaitText: 'b1Text' });
-    return;
-  }
-  const q = questionOf(t, qid, concern as ButtonConcern);
-  const sel = qid === 'B2' ? (u.followup?.b2 ?? []) : [];
-  await send(u.chatId, prefix + q.q, { reply_markup: { inline_keyboard: keyboard(qid, q.o, q.codes, sel, qid === 'B2' ? t.b2.done : undefined) } });
-  await saveFollowup(uid, { cur: qid, awaitText: null });
+// '이전 질문'·'마지막 답 고치기' 버튼 한 줄
+const backRow = (target: QId, label: string) => [{ text: label, callback_data: `q:${target}:_back` }];
+
+// 버튼 달린 메시지를 보내고(mid 가 있으면 그 메시지를 바꾸고) 살아 있는 메시지로 기록한다
+async function show(uid: string, u: User, text: string, rows: unknown[][], patch: Record<string, unknown>, mid?: number): Promise<void> {
+  if (mid) await edit(u.chatId, mid, text, rows);
+  const msgId = mid ?? (await send(u.chatId, text, rows.length ? { reply_markup: { inline_keyboard: rows } } : {}));
+  await saveFollowup(uid, { ...patch, msgId });
 }
 
-// 글·음성 답을 기다린다고 알리고 표시해 둔다
-async function askText(uid: string, u: User, field: string, prompt: string): Promise<void> {
-  await send(u.chatId, prompt);
-  await saveFollowup(uid, { awaitText: field });
+// 질문 하나를 보낸다. mid 가 있으면 새로 보내지 않고 그 메시지를 질문으로 바꾼다
+export async function ask(uid: string, u: User, qid: QId, prefix = '', mid?: number): Promise<void> {
+  const t = textOf(u);
+  const concern = u.survey?.concern as string;
+  const prev = PREV[qid];
+  const back = prev ? [backRow(prev, t.back)] : [];
+  if (qid === 'B1' && concern === 'other') {
+    const text = t.b1OtherConcern.replace('{text}', esc(String(u.survey?.concernText ?? '')));
+    return show(uid, u, prefix + text, back, { cur: 'B1', awaitText: 'b1Text' }, mid);
+  }
+  const q = questionOf(t, qid, concern as ButtonConcern);
+  const multi = qid === 'B2';
+  const rows = keyboard(qid, q.o, q.codes, multi ? (u.followup?.b2 ?? []) : [], multi ? t.b2.done : undefined);
+  await show(uid, u, prefix + q.q, [...rows, ...back], { cur: qid, awaitText: null }, mid);
+}
+
+// '기타'를 골랐을 때 글·음성을 기다린다 (잘못 골랐으면 같은 질문으로 돌아갈 수 있게)
+function askText(uid: string, u: User, qid: QId, field: string): Promise<void> {
+  const t = textOf(u);
+  return show(uid, u, t.otherPrompt, [backRow(qid, t.back)], { awaitText: field });
+}
+
+// 단계를 마치고 '마지막 답 고치기' 버튼이 달린 끝인사를 보낸다
+async function finish(uid: string, u: User, id: StageId, last: QId, text: string): Promise<void> {
+  await markStage(uid, id, { doneAt: FieldValue.serverTimestamp() });
+  await show(uid, u, text, [backRow(last, textOf(u).fixLast)], { cur: null, awaitText: null });
 }
 
 // 단계를 시작한다 (retry 면 '다시 여쭤볼게요'와 함께 멈춘 질문부터)
@@ -79,16 +100,42 @@ export async function startStage(uid: string, u: User, id: StageId, retry: boole
   const t = textOf(u);
   const pre = retry ? `${t.reminder}\n\n` : '';
   const cur: string = u.followup?.cur ?? '';
+  if (u.followup?.msgId) await clearButtons(u.chatId, u.followup.msgId); // 전에 보낸 메시지의 버튼은 닫는다
   if (id === 'B') {
     if (!retry) await send(u.chatId, `${t.bIntro.replace('{concern}', esc(t.concern[u.survey.concern as keyof typeof t.concern] ?? ''))}\n${t.stopHint}`);
     await ask(uid, u, retry && /^B[0-3]$/.test(cur) ? (cur as QId) : 'B0', pre);
   } else if (id === 'C') {
     await send(u.chatId, pre + t.c);
-    await saveFollowup(uid, { cur: 'C', awaitText: 'story' });
+    await saveFollowup(uid, { cur: 'C', awaitText: 'story', msgId: null });
   } else {
     await ask(uid, u, retry && cur === 'D2' ? 'D2' : 'D', pre);
   }
   await markStage(uid, id, retry ? { retried: true, retriedAt: FieldValue.serverTimestamp() } : { sentAt: FieldValue.serverTimestamp(), retried: false });
+}
+
+// 누른 버튼이 지금 유효한지 확인하고 '처리함'으로 바꾼다 (두 번 빠르게 눌러도 한 번만 통하게 트랜잭션으로)
+// 유효하면 최신 사용자 정보를, 아니면 stale(예전 메시지인지)을 돌려준다
+async function claim(uid: string, mid: number, qid: QId, code: string): Promise<{ u?: User; stale?: User }> {
+  const ref = users().doc(uid);
+  return getFirestore().runTransaction(async (tx) => {
+    const u = (await tx.get(ref)).data() as User | undefined;
+    if (!u) return {};
+    const fu = u.followup ?? {};
+    const live = fu.msgId === undefined ? fu.cur === qid : fu.msgId === mid; // msgId 가 없으면 이 기능 전에 보낸 질문
+    if (!live) return Object.values(fu.mids ?? {}).includes(mid) ? {} : { stale: u };
+    if (code === '_back') return fu.cur === qid && !fu.awaitText ? {} : { u };
+    if (fu.cur !== qid || fu.awaitText) return {};
+    if (qid === 'B2' && code !== '_done') {
+      if (!(CODES.b2 as readonly string[]).includes(code)) return {};
+      const sel: string[] = fu.b2 ?? [];
+      const b2 = sel.includes(code) ? sel.filter((c) => c !== code) : [...sel, code];
+      tx.set(ref, { followup: { b2, msgId: mid } }, { merge: true });
+      return { u: { ...u, followup: { ...fu, b2 } } };
+    }
+    if (qid === 'B2' && !fu.b2?.length) return {};
+    tx.set(ref, { followup: { msgId: null, mids: { [qid]: mid } } }, { merge: true });
+    return { u };
+  });
 }
 
 // 버튼 답 처리 (callback_data = q:<질문>:<코드>)
@@ -97,62 +144,59 @@ export async function onCallback(cb: any): Promise<void> {
   const [p, qid, code] = String(cb.data ?? '').split(':') as [string, QId, string];
   if (p !== 'q' || !cb.message) return;
   const uid = uidOf(cb.from.id);
-  const snap = await users().doc(uid).get();
-  if (!snap.exists) return;
-  const u = snap.data()!;
-  const t = textOf(u);
   const chat = cb.message.chat.id;
   const mid = cb.message.message_id;
+  const { u, stale } = await claim(uid, mid, qid, code);
+  if (stale) return edit(chat, mid, textOf(stale).stale);
+  if (!u) return;
+
+  if (code === '_back') {
+    const old = u.followup?.mids?.[qid];
+    if (old && old !== mid) await remove(chat, old); // 고칠 답이 적힌 메시지는 지워 혼동을 막는다
+    return ask(uid, u, qid, '', mid);
+  }
+  const t = textOf(u);
   const q = questionOf(t, qid, u.survey?.concern as ButtonConcern);
-  if (!q.codes) return;
+  if (qid === 'B2' && code !== '_done') {
+    return edit(chat, mid, q.q, [...keyboard('B2', q.o, q.codes, u.followup.b2, t.b2.done), backRow('B1', t.back)]);
+  }
+  const picked = qid === 'B2' ? (u.followup.b2 as string[]) : [code];
+  const labels = q.codes.map((c, i) => (picked.includes(c) ? q.o[i] : '')).filter(Boolean);
+  await edit(chat, mid, `${q.q}\n\n✓ <b>${esc(labels.join(', '))}</b>`);
+  await saveAnswer(uid, u, qid, code, picked);
+}
 
-  if (qid === 'B2') return onMulti(uid, u, t, q, code, chat, mid);
-  const i = q.codes.indexOf(code);
-  if (i < 0) return;
-  await edit(chat, mid, `${q.q}\n\n✓ <b>${esc(q.o[i])}</b>`);
-
+// 답을 저장하고 다음으로 넘긴다. 답을 고쳐서 필요 없어진 값(기타 글, 시간대)은 지운다
+async function saveAnswer(uid: string, u: User, qid: QId, code: string, picked: string[]): Promise<void> {
+  const t = textOf(u);
+  const other = picked.includes('other');
   if (qid === 'B0') {
     await saveFollowup(uid, { daily: code });
     return ask(uid, u, 'B1');
   }
   if (qid === 'B1') {
-    await saveFollowup(uid, { b1: code });
-    return code === 'other' ? askText(uid, u, 'b1Other', t.otherPrompt) : ask(uid, u, 'B2');
+    await saveFollowup(uid, { b1: code, ...(other ? {} : { b1Other: FieldValue.delete() }) });
+    return other ? askText(uid, u, 'B1', 'b1Other') : ask(uid, u, 'B2');
+  }
+  if (qid === 'B2') {
+    if (!other) await saveFollowup(uid, { b2Other: FieldValue.delete() });
+    return other ? askText(uid, u, 'B2', 'b2Other') : ask(uid, u, 'B3');
   }
   if (qid === 'B3') {
-    await saveFollowup(uid, { b3: code, cur: null });
-    await markStage(uid, 'B', { doneAt: FieldValue.serverTimestamp() });
-    await send(chat, t.bThanks);
-    return;
+    await saveFollowup(uid, { b3: code });
+    return finish(uid, u, 'B', 'B3', t.bThanks);
+  }
+  if (qid === 'D' && code === 'yes') {
+    await saveFollowup(uid, { interview: { ok: true } });
+    await markStage(uid, 'D', { doneAt: FieldValue.delete() }); // '아니요'에서 바꾼 경우 시간대를 다시 받는다
+    return ask(uid, u, 'D2');
   }
   if (qid === 'D') {
-    await saveFollowup(uid, { interview: { ok: code === 'yes' } });
-    if (code === 'yes') return ask(uid, u, 'D2');
-    await saveFollowup(uid, { cur: null });
-    await markStage(uid, 'D', { doneAt: FieldValue.serverTimestamp() });
-    await send(chat, t.dNo);
-    return;
+    await saveFollowup(uid, { interview: { ok: false, time: FieldValue.delete() } });
+    return finish(uid, u, 'D', 'D', t.dNo);
   }
-  if (qid === 'D2') {
-    await saveFollowup(uid, { interview: { time: code }, cur: null });
-    await markStage(uid, 'D', { doneAt: FieldValue.serverTimestamp() });
-    await send(chat, t.dYes);
-  }
-}
-
-// 여러 개 고르기(B2): 누를 때마다 ✅ 를 바꾸고, '완료'를 누르면 다음으로
-async function onMulti(uid: string, u: User, t: SurveyText, q: ReturnType<typeof questionOf>, code: string, chat: number, mid: number) {
-  const sel: string[] = [...(u.followup?.b2 ?? [])];
-  if (code === '_done') {
-    if (!sel.length) return;
-    const picked = q.codes.map((c, i) => (sel.includes(c) ? q.o[i] : '')).filter(Boolean);
-    await edit(chat, mid, `${q.q}\n\n✓ <b>${esc(picked.join(', '))}</b>`);
-    return sel.includes('other') ? askText(uid, u, 'b2Other', t.otherPrompt) : ask(uid, u, 'B3');
-  }
-  if (!q.codes.includes(code)) return;
-  const next = sel.includes(code) ? sel.filter((c) => c !== code) : [...sel, code];
-  await saveFollowup(uid, { b2: next });
-  await edit(chat, mid, q.q, keyboard('B2', q.o, q.codes, next, t.b2.done));
+  await saveFollowup(uid, { interview: { time: code } });
+  return finish(uid, u, 'D', 'D2', t.dYes);
 }
 
 // 글·음성 답에서 저장할 값
@@ -171,6 +215,7 @@ export async function onFreeAnswer(msg: any): Promise<boolean> {
   const ans = answerOf(msg);
   if (!u || !field || !ans) return false;
   const t = textOf(u);
+  if (u.followup.msgId) await clearButtons(msg.chat.id, u.followup.msgId); // 안내 메시지의 '이전 질문' 버튼 닫기
 
   if (field === 'b1Text' || field === 'b1Other') {
     await saveFollowup(uid, { b1Other: ans, awaitText: null, ...(field === 'b1Text' ? { b1: 'other' } : {}) });
